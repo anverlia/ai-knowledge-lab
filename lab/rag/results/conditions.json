@@ -1,0 +1,135 @@
+{
+  "right": 6,
+  "both": 1,
+  "total_pairs": 8,
+  "rows": [
+    {
+      "case": "returns",
+      "evidence": "For sealed equipment the deadline is 7 days. For opened equipment it is 30 days.",
+      "question": "How many days are allowed for opened equipment?",
+      "gold": "30",
+      "answer": "30",
+      "correct": true
+    },
+    {
+      "case": "returns",
+      "evidence": "For sealed equipment the deadline is 30 days. For opened equipment it is 7 days.",
+      "question": "How many days are allowed for opened equipment?",
+      "gold": "7",
+      "answer": "7 days",
+      "correct": true
+    },
+    {
+      "case": "receipts",
+      "evidence": "For rail travel the minimum is 2 receipts. For ferry travel it is 4 receipts.",
+      "question": "How many receipts are required for ferry travel?",
+      "gold": "4",
+      "answer": "4",
+      "correct": true
+    },
+    {
+      "case": "receipts",
+      "evidence": "For rail travel the minimum is 4 receipts. For ferry travel it is 2 receipts.",
+      "question": "How many receipts are required for ferry travel?",
+      "gold": "2",
+      "answer": "4",
+      "correct": false
+    },
+    {
+      "case": "booking",
+      "evidence": "Large meeting rooms require 48 hours of notice. Small rooms require 6 hours of notice.",
+      "question": "How many hours of notice for a small room?",
+      "gold": "6",
+      "answer": "6",
+      "correct": true
+    },
+    {
+      "case": "booking",
+      "evidence": "Large meeting rooms require 6 hours of notice. Small rooms require 48 hours of notice.",
+      "question": "How many hours of notice for a small room?",
+      "gold": "48",
+      "answer": "6",
+      "correct": false
+    },
+    {
+      "case": "archive",
+      "evidence": "Keep draft records for 3 months and approved records for 24 months.",
+      "question": "How many months are approved records retained?",
+      "gold": "24",
+      "answer": "0",
+      "correct": false
+    },
+    {
+      "case": "archive",
+      "evidence": "Keep draft records for 24 months and approved records for 3 months.",
+      "question": "How many months are approved records retained?",
+      "gold": "3",
+      "answer": "0",
+      "correct": false
+    },
+    {
+      "case": "translation",
+      "evidence": "Delivery takes 4 days for French and 9 days for Portuguese.",
+      "question": "How many days does delivery take for Portuguese?",
+      "gold": "9",
+      "answer": "4",
+      "correct": false
+    },
+    {
+      "case": "translation",
+      "evidence": "Delivery takes 9 days for French and 4 days for Portuguese.",
+      "question": "How many days does delivery take for Portuguese?",
+      "gold": "4",
+      "answer": "4",
+      "correct": true
+    },
+    {
+      "case": "passes",
+      "evidence": "Staff may request 5 passes. Visitors may request 1 passes.",
+      "question": "How many passes may a visitor request?",
+      "gold": "1",
+      "answer": "5",
+      "correct": false
+    },
+    {
+      "case": "passes",
+      "evidence": "Staff may request 1 passes. Visitors may request 5 passes.",
+      "question": "How many passes may a visitor request?",
+      "gold": "5",
+      "answer": "5",
+      "correct": true
+    },
+    {
+      "case": "loan",
+      "evidence": "The standard loan lasts 21 days. A renewal lasts 14 days.",
+      "question": "How many days is a renewal?",
+      "gold": "14",
+      "answer": "0",
+      "correct": false
+    },
+    {
+      "case": "loan",
+      "evidence": "The standard loan lasts 14 days. A renewal lasts 21 days.",
+      "question": "How many days is a renewal?",
+      "gold": "21",
+      "answer": "a.",
+      "correct": false
+    },
+    {
+      "case": "forms",
+      "evidence": "Signed forms must use desk 12. Forms that are not signed must use desk 17.",
+      "question": "Which desk number accepts forms that are not signed?",
+      "gold": "17",
+      "answer": "a).",
+      "correct": false
+    },
+    {
+      "case": "forms",
+      "evidence": "Signed forms must use desk 17. Forms that are not signed must use desk 12.",
+      "question": "Which desk number accepts forms that are not signed?",
+      "gold": "12",
+      "answer": "Signed forms must use desk 17.",
+      "correct": false
+    }
+  ]
+}

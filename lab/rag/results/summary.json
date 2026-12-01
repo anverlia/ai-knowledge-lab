@@ -1,0 +1,146 @@
+{
+  "documents": 252,
+  "topics": 8,
+  "cal_n": 64,
+  "test_n": 144,
+  "metrics": {
+    "bm": {
+      "n": 96,
+      "top1": 80,
+      "top5": 92,
+      "mrr10": 0.878224
+    },
+    "dense": {
+      "n": 96,
+      "top1": 66,
+      "top5": 86,
+      "mrr10": 0.776339
+    },
+    "rrf": {
+      "n": 96,
+      "top1": 77,
+      "top5": 94,
+      "mrr10": 0.87963
+    }
+  },
+  "exclusive_at5": {
+    "bm_only": 9,
+    "dense_only": 3,
+    "both": 83,
+    "neither": 1
+  },
+  "rrf_minus_at5": {
+    "bm": {
+      "delta": 0.020833,
+      "ci95": [
+        -0.010417,
+        0.0625
+      ]
+    },
+    "dense": {
+      "delta": 0.083333,
+      "ci95": [
+        0.03125,
+        0.145833
+      ]
+    }
+  },
+  "reader": {
+    "oracle": {
+      "em": 0.802083,
+      "f1": 0.875984
+    },
+    "rrf_top1": {
+      "em": 0.666667,
+      "f1": 0.751329
+    },
+    "correct_doc_wrong_exact": 14,
+    "correct_doc_n": 77
+  },
+  "refusal": {
+    "threshold": 22.812042,
+    "cal": {
+      "answerable": 32,
+      "unanswerable": 32,
+      "false_refusals": 13,
+      "false_answers": 12,
+      "balanced_error": 0.390625,
+      "overall_em": 0.578125
+    },
+    "test": {
+      "answerable": 96,
+      "unanswerable": 48,
+      "false_refusals": 46,
+      "false_answers": 15,
+      "balanced_error": 0.39583333333333337,
+      "overall_em": 0.534722
+    },
+    "forced_test": {
+      "answerable": 96,
+      "unanswerable": 48,
+      "false_refusals": 0,
+      "false_answers": 48,
+      "balanced_error": 0.5,
+      "overall_em": 0.534722
+    }
+  },
+  "runtime": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16",
+    "numpy": "2.2.6",
+    "onnxruntime": "1.22.1",
+    "tokenizers": "0.21.4",
+    "index_bm_ms": 10.174,
+    "index_vector_ms": 5903.188,
+    "vectors_bytes": 387072,
+    "median_ms": {
+      "bm_ms": 0.751,
+      "dense_ms": 2.466,
+      "fusion_only_ms": 0.048,
+      "selected_ms": 34.297
+    }
+  },
+  "generation": {
+    "gold": {
+      "n": 24,
+      "em": 0.208333,
+      "f1": 0.380339,
+      "refused": 2
+    },
+    "rrf": {
+      "n": 24,
+      "em": 0.166667,
+      "f1": 0.269845,
+      "refused": 2
+    },
+    "empty": {
+      "n": 24,
+      "em": 0.0,
+      "f1": 0.017992,
+      "refused": 2
+    },
+    "unanswerable_gold": {
+      "n": 16,
+      "em": 0.0,
+      "f1": 0.0,
+      "refused": 0
+    }
+  },
+  "multilingual": {
+    "id": {
+      "lexical_hit": 12,
+      "dense_hit": 11,
+      "hybrid_hit": 12
+    },
+    "zh_pt": {
+      "lexical_hit": 0,
+      "dense_hit": 10,
+      "hybrid_hit": 10
+    },
+    "pt_pt": {
+      "lexical_hit": 4,
+      "dense_hit": 10,
+      "hybrid_hit": 7
+    }
+  }
+}

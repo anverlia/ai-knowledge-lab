@@ -1,0 +1,3858 @@
+[
+  {
+    "id": "56e16182e3433e1400422e28",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/0",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 27.170931,
+    "oracle_ms": 27.79,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/0",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 26.531,
+    "bm_ms": 1.144,
+    "dense_ms": 3.176,
+    "fusion_only_ms": 0.058
+  },
+  {
+    "id": "56e1b169cd28a01900c67a75",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/15",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.530761,
+    "oracle_ms": 23.409,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/15",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 23.339,
+    "bm_ms": 0.832,
+    "dense_ms": 3.03,
+    "fusion_only_ms": 0.051
+  },
+  {
+    "id": "56e1ee4de3433e1400423210",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/38",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.352941
+    },
+    "margin": 17.013126,
+    "oracle_ms": 36.465,
+    "bm": 2,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/38",
+    "selected": {
+      "em": 0,
+      "f1": 0.352941
+    },
+    "selected_ms": 34.536,
+    "bm_ms": 1.101,
+    "dense_ms": 2.878,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "56e1f10ee3433e1400423225",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/40",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 28.453558,
+    "oracle_ms": 11.58,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/40",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 13.239,
+    "bm_ms": 0.604,
+    "dense_ms": 2.455,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "56e1a38de3433e1400423060",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/10",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 18.462975,
+    "oracle_ms": 28.009,
+    "bm": 3,
+    "dense": 3,
+    "rrf": 2,
+    "chosen": "Computational_complexity_theory/2",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 34.975,
+    "bm_ms": 0.868,
+    "dense_ms": 3.069,
+    "fusion_only_ms": 0.046
+  },
+  {
+    "id": "56e1c7e2cd28a01900c67b75",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/28",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.4
+    },
+    "margin": 16.160235,
+    "oracle_ms": 11.123,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/28",
+    "selected": {
+      "em": 0,
+      "f1": 0.4
+    },
+    "selected_ms": 12.726,
+    "bm_ms": 0.771,
+    "dense_ms": 2.916,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "56e1dc62cd28a01900c67bcc",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/33",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.146883,
+    "oracle_ms": 22.087,
+    "bm": 5,
+    "dense": 8,
+    "rrf": 4,
+    "chosen": "Computational_complexity_theory/2",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 30.835,
+    "bm_ms": 0.662,
+    "dense_ms": 2.724,
+    "fusion_only_ms": 0.045
+  },
+  {
+    "id": "56e1b355e3433e14004230b1",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/16",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.160511,
+    "oracle_ms": 26.823,
+    "bm": 14,
+    "dense": 1,
+    "rrf": 3,
+    "chosen": "Computational_complexity_theory/2",
+    "selected": {
+      "em": 0,
+      "f1": 0.333333
+    },
+    "selected_ms": 24.299,
+    "bm_ms": 0.667,
+    "dense_ms": 2.648,
+    "fusion_only_ms": 0.046
+  },
+  {
+    "id": "56e1b754cd28a01900c67ac0",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/18",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.266667
+    },
+    "margin": 23.126022,
+    "oracle_ms": 12.516,
+    "bm": 1,
+    "dense": 2,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/18",
+    "selected": {
+      "em": 0,
+      "f1": 0.266667
+    },
+    "selected_ms": 17.513,
+    "bm_ms": 0.603,
+    "dense_ms": 2.532,
+    "fusion_only_ms": 0.046
+  },
+  {
+    "id": "56e1c4fce3433e1400423152",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/26",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.383208,
+    "oracle_ms": 19.284,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/26",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 21.236,
+    "bm_ms": 0.77,
+    "dense_ms": 2.916,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "56e1ba41cd28a01900c67ae1",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/20",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 15.351789,
+    "oracle_ms": 28.706,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/20",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 32.354,
+    "bm_ms": 0.995,
+    "dense_ms": 2.795,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "56e16839cd28a01900c67889",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/1",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.278681,
+    "oracle_ms": 33.755,
+    "bm": 1,
+    "dense": 2,
+    "rrf": 1,
+    "chosen": "Computational_complexity_theory/1",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 33.92,
+    "bm_ms": 0.832,
+    "dense_ms": 2.357,
+    "fusion_only_ms": 0.046
+  },
+  {
+    "id": "5ad56d3e5b96ef001a10ae87",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/40",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 28.172118,
+    "oracle_ms": 19.184
+  },
+  {
+    "id": "5ad565575b96ef001a10adb2",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/31",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.282301,
+    "oracle_ms": 31.965
+  },
+  {
+    "id": "5ad54e7c5b96ef001a10ac76",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/21",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 18.116024,
+    "oracle_ms": 46.567
+  },
+  {
+    "id": "5ad54e7c5b96ef001a10ac7a",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/21",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 20.06771,
+    "oracle_ms": 46.164
+  },
+  {
+    "id": "5ad561c85b96ef001a10ad3d",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/27",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.792587,
+    "oracle_ms": 43.344
+  },
+  {
+    "id": "5ad5501f5b96ef001a10ac90",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/23",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.886015,
+    "oracle_ms": 10.217
+  },
+  {
+    "id": "56e1ded7cd28a01900c67bd4",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/35",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 27.93105,
+    "oracle_ms": 26.815
+  },
+  {
+    "id": "56e1febfe3433e1400423236",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/42",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.650149,
+    "oracle_ms": 33.187
+  },
+  {
+    "id": "56e20a3ae3433e140042324e",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/47",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.295501,
+    "oracle_ms": 39.931
+  },
+  {
+    "id": "56e1b62ecd28a01900c67aa5",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/17",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 18.759559,
+    "oracle_ms": 63.866
+  },
+  {
+    "id": "5ad545545b96ef001a10ac07",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/14",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.886514,
+    "oracle_ms": 26.403
+  },
+  {
+    "id": "5ad56ef05b96ef001a10aea8",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/42",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 26.357558,
+    "oracle_ms": 34.453
+  },
+  {
+    "id": "5ad572b15b96ef001a10af08",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/47",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 25.923673,
+    "oracle_ms": 36.086
+  },
+  {
+    "id": "5ad5364c5b96ef001a10ab93",
+    "topic": "Computational complexity theory",
+    "gold": "Computational_complexity_theory/3",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 16.437068,
+    "oracle_ms": 31.878
+  },
+  {
+    "id": "572750e8dd62a815002e9af3",
+    "topic": "Construction",
+    "gold": "Construction/13",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.647384,
+    "oracle_ms": 25.517,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/13",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 42.03,
+    "bm_ms": 0.407,
+    "dense_ms": 2.334,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "572751b4708984140094dc1b",
+    "topic": "Construction",
+    "gold": "Construction/14",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.612771,
+    "oracle_ms": 33.072,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/14",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 39.22,
+    "bm_ms": 0.755,
+    "dense_ms": 2.281,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57274e975951b619008f87fa",
+    "topic": "Construction",
+    "gold": "Construction/10",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.444462,
+    "oracle_ms": 20.172,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/10",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 25.647,
+    "bm_ms": 0.923,
+    "dense_ms": 2.747,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572751b4708984140094dc1f",
+    "topic": "Construction",
+    "gold": "Construction/14",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.864181,
+    "oracle_ms": 38.109,
+    "bm": 1,
+    "dense": 7,
+    "rrf": 1,
+    "chosen": "Construction/14",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 38.447,
+    "bm_ms": 0.75,
+    "dense_ms": 2.257,
+    "fusion_only_ms": 0.034
+  },
+  {
+    "id": "5727565ef1498d1400e8f674",
+    "topic": "Construction",
+    "gold": "Construction/20",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 20.22801,
+    "oracle_ms": 47.942,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/20",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 43.694,
+    "bm_ms": 0.918,
+    "dense_ms": 2.501,
+    "fusion_only_ms": 0.078
+  },
+  {
+    "id": "572742bd5951b619008f8787",
+    "topic": "Construction",
+    "gold": "Construction/6",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.588423,
+    "oracle_ms": 26.194,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/6",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 31.055,
+    "bm_ms": 0.752,
+    "dense_ms": 2.257,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "57273a465951b619008f8701",
+    "topic": "Construction",
+    "gold": "Construction/0",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.97652,
+    "oracle_ms": 14.917,
+    "bm": 1,
+    "dense": 2,
+    "rrf": 1,
+    "chosen": "Construction/0",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 16.113,
+    "bm_ms": 0.61,
+    "dense_ms": 2.079,
+    "fusion_only_ms": 0.033
+  },
+  {
+    "id": "572744aff1498d1400e8f588",
+    "topic": "Construction",
+    "gold": "Construction/7",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.488714,
+    "oracle_ms": 28.398,
+    "bm": 1,
+    "dense": 4,
+    "rrf": 1,
+    "chosen": "Construction/7",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 29.327,
+    "bm_ms": 0.782,
+    "dense_ms": 2.32,
+    "fusion_only_ms": 0.034
+  },
+  {
+    "id": "572755b7708984140094dc4f",
+    "topic": "Construction",
+    "gold": "Construction/19",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.666667
+    },
+    "margin": 24.277184,
+    "oracle_ms": 27.663,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/19",
+    "selected": {
+      "em": 0,
+      "f1": 0.666667
+    },
+    "selected_ms": 35.405,
+    "bm_ms": 0.679,
+    "dense_ms": 2.28,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572756fe708984140094dc71",
+    "topic": "Construction",
+    "gold": "Construction/21",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.069156,
+    "oracle_ms": 37.362,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/21",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 37.18,
+    "bm_ms": 1.1,
+    "dense_ms": 2.327,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57275411dd62a815002e9b33",
+    "topic": "Construction",
+    "gold": "Construction/17",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.44471,
+    "oracle_ms": 32.893,
+    "bm": 1,
+    "dense": 6,
+    "rrf": 1,
+    "chosen": "Construction/17",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 33.697,
+    "bm_ms": 0.578,
+    "dense_ms": 2.254,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57274046dd62a815002e9a12",
+    "topic": "Construction",
+    "gold": "Construction/5",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.033862,
+    "oracle_ms": 35.714,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Construction/5",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 36.19,
+    "bm_ms": 0.829,
+    "dense_ms": 3.064,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "5a25fa34c93d92001a400370",
+    "topic": "Construction",
+    "gold": "Construction/21",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.44947,
+    "oracle_ms": 26.04
+  },
+  {
+    "id": "5a25e0a9ef59cd001a623d01",
+    "topic": "Construction",
+    "gold": "Construction/13",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.061027,
+    "oracle_ms": 33.169
+  },
+  {
+    "id": "5a25ade0ef59cd001a623c44",
+    "topic": "Construction",
+    "gold": "Construction/3",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.161857,
+    "oracle_ms": 23.381
+  },
+  {
+    "id": "5a2358cc82b03a001a4aa798",
+    "topic": "Construction",
+    "gold": "Construction/5",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 25.779846,
+    "oracle_ms": 21.02
+  },
+  {
+    "id": "5a25a709ef59cd001a623c11",
+    "topic": "Construction",
+    "gold": "Construction/0",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.662623,
+    "oracle_ms": 21.985
+  },
+  {
+    "id": "5a25bd5cef59cd001a623cc7",
+    "topic": "Construction",
+    "gold": "Construction/7",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 19.081343,
+    "oracle_ms": 36.705
+  },
+  {
+    "id": "5727526cdd62a815002e9b0e",
+    "topic": "Construction",
+    "gold": "Construction/15",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.32063,
+    "oracle_ms": 28.293
+  },
+  {
+    "id": "57273d8bf1498d1400e8f4ff",
+    "topic": "Construction",
+    "gold": "Construction/2",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.66011,
+    "oracle_ms": 26.247
+  },
+  {
+    "id": "5727502f708984140094dc0a",
+    "topic": "Construction",
+    "gold": "Construction/12",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.89276,
+    "oracle_ms": 44.177
+  },
+  {
+    "id": "57273d8bf1498d1400e8f501",
+    "topic": "Construction",
+    "gold": "Construction/2",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 19.5843,
+    "oracle_ms": 28.957
+  },
+  {
+    "id": "5a2350d582b03a001a4aa774",
+    "topic": "Construction",
+    "gold": "Construction/1",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.416344,
+    "oracle_ms": 31.896
+  },
+  {
+    "id": "5a25a8e9ef59cd001a623c21",
+    "topic": "Construction",
+    "gold": "Construction/1",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.709913,
+    "oracle_ms": 21.172
+  },
+  {
+    "id": "5a25ab1bef59cd001a623c35",
+    "topic": "Construction",
+    "gold": "Construction/2",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 9.856794,
+    "oracle_ms": 15.609
+  },
+  {
+    "id": "5a25c41def59cd001a623cdb",
+    "topic": "Construction",
+    "gold": "Construction/9",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 18.339828,
+    "oracle_ms": 28.713
+  },
+  {
+    "id": "572686ac5951b619008f75ad",
+    "topic": "Geology",
+    "gold": "Geology/23",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.88286,
+    "oracle_ms": 25.086,
+    "bm": 1,
+    "dense": 12,
+    "rrf": 3,
+    "chosen": "Geology/22",
+    "selected": {
+      "em": 0,
+      "f1": 0.222222
+    },
+    "selected_ms": 20.497,
+    "bm_ms": 0.661,
+    "dense_ms": 2.602,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "572669a9dd62a815002e8418",
+    "topic": "Geology",
+    "gold": "Geology/7",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 15.121693,
+    "oracle_ms": 28.131,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/7",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 39.815,
+    "bm_ms": 1.263,
+    "dense_ms": 3.092,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572673f5708984140094c69d",
+    "topic": "Geology",
+    "gold": "Geology/12",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.010298,
+    "oracle_ms": 54.843,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/12",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 43.709,
+    "bm_ms": 1.105,
+    "dense_ms": 2.777,
+    "fusion_only_ms": 0.036
+  },
+  {
+    "id": "57268220f1498d1400e8e216",
+    "topic": "Geology",
+    "gold": "Geology/20",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.993368,
+    "oracle_ms": 32.096,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/20",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 23.955,
+    "bm_ms": 0.893,
+    "dense_ms": 2.428,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57267947f1498d1400e8e0ed",
+    "topic": "Geology",
+    "gold": "Geology/15",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.369328,
+    "oracle_ms": 29.473,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/15",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 40.35,
+    "bm_ms": 0.875,
+    "dense_ms": 2.531,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "572669a9dd62a815002e8416",
+    "topic": "Geology",
+    "gold": "Geology/7",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.64848,
+    "oracle_ms": 22.755,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/7",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 38.371,
+    "bm_ms": 1.226,
+    "dense_ms": 2.665,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "57267947f1498d1400e8e0ee",
+    "topic": "Geology",
+    "gold": "Geology/15",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.338737,
+    "oracle_ms": 42.388,
+    "bm": 1,
+    "dense": 4,
+    "rrf": 2,
+    "chosen": "Geology/9",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 51.131,
+    "bm_ms": 0.567,
+    "dense_ms": 2.325,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "572686ac5951b619008f75aa",
+    "topic": "Geology",
+    "gold": "Geology/23",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.495391,
+    "oracle_ms": 42.896,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/23",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 43.047,
+    "bm_ms": 1.11,
+    "dense_ms": 2.701,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "572657d9dd62a815002e8231",
+    "topic": "Geology",
+    "gold": "Geology/0",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.4
+    },
+    "margin": 16.494572,
+    "oracle_ms": 51.621,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/0",
+    "selected": {
+      "em": 0,
+      "f1": 0.4
+    },
+    "selected_ms": 38.996,
+    "bm_ms": 1.137,
+    "dense_ms": 2.893,
+    "fusion_only_ms": 0.036
+  },
+  {
+    "id": "57268066708984140094c825",
+    "topic": "Geology",
+    "gold": "Geology/19",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.888889
+    },
+    "margin": 24.765664,
+    "oracle_ms": 23.545,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/19",
+    "selected": {
+      "em": 0,
+      "f1": 0.888889
+    },
+    "selected_ms": 27.493,
+    "bm_ms": 0.645,
+    "dense_ms": 2.696,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572665ff708984140094c4c6",
+    "topic": "Geology",
+    "gold": "Geology/5",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 20.732917,
+    "oracle_ms": 29.891,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/5",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 28.471,
+    "bm_ms": 1.317,
+    "dense_ms": 3.022,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57265d08708984140094c399",
+    "topic": "Geology",
+    "gold": "Geology/1",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.293573,
+    "oracle_ms": 39.56,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Geology/1",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 27.705,
+    "bm_ms": 0.665,
+    "dense_ms": 2.766,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "5a58db973e1742001a15ce4e",
+    "topic": "Geology",
+    "gold": "Geology/2",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 16.691442,
+    "oracle_ms": 32.352
+  },
+  {
+    "id": "5a5915cd3e1742001a15cf76",
+    "topic": "Geology",
+    "gold": "Geology/14",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.663625,
+    "oracle_ms": 22.957
+  },
+  {
+    "id": "5a580070770dc0001aeeff3a",
+    "topic": "Geology",
+    "gold": "Geology/12",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.488505,
+    "oracle_ms": 48.137
+  },
+  {
+    "id": "5a58e9133e1742001a15cea6",
+    "topic": "Geology",
+    "gold": "Geology/5",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 14.32455,
+    "oracle_ms": 17.26
+  },
+  {
+    "id": "5a592e733e1742001a15cff7",
+    "topic": "Geology",
+    "gold": "Geology/23",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.650804,
+    "oracle_ms": 26.446
+  },
+  {
+    "id": "5a57cc97770dc0001aeefd88",
+    "topic": "Geology",
+    "gold": "Geology/2",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 16.389382,
+    "oracle_ms": 53.767
+  },
+  {
+    "id": "572683f95951b619008f7526",
+    "topic": "Geology",
+    "gold": "Geology/21",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.916154,
+    "oracle_ms": 52.72
+  },
+  {
+    "id": "572671a5f1498d1400e8dfe4",
+    "topic": "Geology",
+    "gold": "Geology/11",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 15.12951,
+    "oracle_ms": 26.183
+  },
+  {
+    "id": "57266193dd62a815002e832c",
+    "topic": "Geology",
+    "gold": "Geology/3",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.25
+    },
+    "margin": 19.193146,
+    "oracle_ms": 28.207
+  },
+  {
+    "id": "572671a5f1498d1400e8dfe7",
+    "topic": "Geology",
+    "gold": "Geology/11",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.862891,
+    "oracle_ms": 25.531
+  },
+  {
+    "id": "5a592c9d3e1742001a15cfd7",
+    "topic": "Geology",
+    "gold": "Geology/21",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 16.805668,
+    "oracle_ms": 51.746
+  },
+  {
+    "id": "5a582cfa770dc0001aef0014",
+    "topic": "Geology",
+    "gold": "Geology/24",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 24.93131,
+    "oracle_ms": 28.952
+  },
+  {
+    "id": "5a590de93e1742001a15cf58",
+    "topic": "Geology",
+    "gold": "Geology/11",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.032216,
+    "oracle_ms": 39.014
+  },
+  {
+    "id": "5a58e3833e1742001a15ce84",
+    "topic": "Geology",
+    "gold": "Geology/4",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 10.1177,
+    "oracle_ms": 45.256
+  },
+  {
+    "id": "572634a789a1e219009ac56f",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/1",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 19.753165,
+    "oracle_ms": 24.4,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Packet_switching/1",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 25.545,
+    "bm_ms": 0.442,
+    "dense_ms": 2.23,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "5726378238643c19005ad315",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/4",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 19.029482,
+    "oracle_ms": 27.376,
+    "bm": 1,
+    "dense": 8,
+    "rrf": 2,
+    "chosen": "University_of_Chicago/7",
+    "selected": {
+      "em": 0,
+      "f1": 0.153846
+    },
+    "selected_ms": 37.09,
+    "bm_ms": 0.663,
+    "dense_ms": 2.146,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "57263c78ec44d21400f3dc7b",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/8",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 20.799926,
+    "oracle_ms": 37.253,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Packet_switching/8",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 31.569,
+    "bm_ms": 0.675,
+    "dense_ms": 2.363,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57263dcd89a1e219009ac5a4",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/10",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 16.567978,
+    "oracle_ms": 25.84,
+    "bm": 22,
+    "dense": 7,
+    "rrf": 4,
+    "chosen": "Geology/8",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 20.855,
+    "bm_ms": 0.607,
+    "dense_ms": 2.079,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "572629c6271a42140099d6a6",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/4",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.981403,
+    "oracle_ms": 30.631,
+    "bm": 1,
+    "dense": 5,
+    "rrf": 1,
+    "chosen": "Packet_switching/4",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 31.417,
+    "bm_ms": 0.803,
+    "dense_ms": 2.069,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "5726378238643c19005ad314",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/4",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.63083,
+    "oracle_ms": 31.119,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Packet_switching/4",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 30.929,
+    "bm_ms": 0.686,
+    "dense_ms": 1.975,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "5726356938643c19005ad300",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/2",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 20.58391,
+    "oracle_ms": 21.252,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Packet_switching/2",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 25.034,
+    "bm_ms": 0.406,
+    "dense_ms": 1.965,
+    "fusion_only_ms": 0.046
+  },
+  {
+    "id": "5726431aec44d21400f3dd16",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/15",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.090596,
+    "oracle_ms": 43.338,
+    "bm": 1,
+    "dense": 15,
+    "rrf": 3,
+    "chosen": "Construction/15",
+    "selected": {
+      "em": 0,
+      "f1": 0.066667
+    },
+    "selected_ms": 25.701,
+    "bm_ms": 0.676,
+    "dense_ms": 2.159,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "5726219489a1e219009ac2d0",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/2",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.402932,
+    "oracle_ms": 29.097,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Packet_switching/2",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 29.954,
+    "bm_ms": 0.667,
+    "dense_ms": 2.487,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "5726472bdd62a815002e8045",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/20",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.148368,
+    "oracle_ms": 33.037,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Packet_switching/20",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 23.074,
+    "bm_ms": 0.472,
+    "dense_ms": 1.738,
+    "fusion_only_ms": 0.035
+  },
+  {
+    "id": "5725d34089a1e219009abf52",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/0",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.200386,
+    "oracle_ms": 43.123,
+    "bm": 1,
+    "dense": 18,
+    "rrf": 1,
+    "chosen": "Packet_switching/0",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 45.139,
+    "bm_ms": 0.419,
+    "dense_ms": 2.034,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "5725d34089a1e219009abf51",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/0",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 20.776263,
+    "oracle_ms": 44.663,
+    "bm": 2,
+    "dense": 2,
+    "rrf": 2,
+    "chosen": "Packet_switching/3",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 37.66,
+    "bm_ms": 0.433,
+    "dense_ms": 2.219,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "5a668172f038b7001ab0befa",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/5",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.484827,
+    "oracle_ms": 57.426
+  },
+  {
+    "id": "5a6688fcf038b7001ab0bf6d",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/8",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 20.177632,
+    "oracle_ms": 36.932
+  },
+  {
+    "id": "5a5645196349e2001acdccff",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/0",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.834073,
+    "oracle_ms": 45.873
+  },
+  {
+    "id": "5a605b5ee9e1cc001a33cd3e",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/4",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 15.58074,
+    "oracle_ms": 21.925
+  },
+  {
+    "id": "5a605b5ee9e1cc001a33cd40",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/4",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 6.526659,
+    "oracle_ms": 25.125
+  },
+  {
+    "id": "5a668172f038b7001ab0befb",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/5",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.988367,
+    "oracle_ms": 41.392
+  },
+  {
+    "id": "57263677ec44d21400f3dc49",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/3",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.742417,
+    "oracle_ms": 22.85
+  },
+  {
+    "id": "57263ea0271a42140099d7c6",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/11",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 18.792081,
+    "oracle_ms": 31.706
+  },
+  {
+    "id": "57263677ec44d21400f3dc4b",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/3",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.512821
+    },
+    "margin": 14.771433,
+    "oracle_ms": 25.513
+  },
+  {
+    "id": "57264586f1498d1400e8dac8",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/18",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.4
+    },
+    "margin": 22.930826,
+    "oracle_ms": 36.877
+  },
+  {
+    "id": "5a669a2cf038b7001ab0c048",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/19",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 23.33602,
+    "oracle_ms": 28.476
+  },
+  {
+    "id": "5a6059ace9e1cc001a33cd38",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/3",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 6.848868,
+    "oracle_ms": 40.603
+  },
+  {
+    "id": "5a5508f5134fea001a0e1828",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/3",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.541521,
+    "oracle_ms": 37.174
+  },
+  {
+    "id": "5a55319c134fea001a0e19bb",
+    "topic": "Packet switching",
+    "gold": "Packet_switching/22",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 17.752492,
+    "oracle_ms": 55.319
+  },
+  {
+    "id": "57299a6f6aef051400155018",
+    "topic": "Prime number",
+    "gold": "Prime_number/24",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.080946,
+    "oracle_ms": 49.433,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/24",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 47.163,
+    "bm_ms": 1.218,
+    "dense_ms": 3.151,
+    "fusion_only_ms": 0.054
+  },
+  {
+    "id": "57297781af94a219006aa4a7",
+    "topic": "Prime number",
+    "gold": "Prime_number/6",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 18.448378,
+    "oracle_ms": 44.83,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/6",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 38.062,
+    "bm_ms": 1.222,
+    "dense_ms": 3.791,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572987e46aef051400154fa6",
+    "topic": "Prime number",
+    "gold": "Prime_number/15",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 8.18059,
+    "oracle_ms": 31.753,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/15",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 44.246,
+    "bm_ms": 0.946,
+    "dense_ms": 4.357,
+    "fusion_only_ms": 0.041
+  },
+  {
+    "id": "572978f91d046914007794d7",
+    "topic": "Prime number",
+    "gold": "Prime_number/7",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.5
+    },
+    "margin": 20.193123,
+    "oracle_ms": 26.427,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/7",
+    "selected": {
+      "em": 0,
+      "f1": 0.5
+    },
+    "selected_ms": 32.39,
+    "bm_ms": 0.569,
+    "dense_ms": 2.518,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "572970c11d04691400779466",
+    "topic": "Prime number",
+    "gold": "Prime_number/2",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.163631,
+    "oracle_ms": 22.224,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/2",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 31.804,
+    "bm_ms": 0.958,
+    "dense_ms": 3.434,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "57297a276aef051400154f89",
+    "topic": "Prime number",
+    "gold": "Prime_number/8",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 27.18031,
+    "oracle_ms": 36.971,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/8",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 47.704,
+    "bm_ms": 0.989,
+    "dense_ms": 3.137,
+    "fusion_only_ms": 0.072
+  },
+  {
+    "id": "57299ec43f37b3190047850d",
+    "topic": "Prime number",
+    "gold": "Prime_number/27",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.355459,
+    "oracle_ms": 39.242,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/27",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 40.086,
+    "bm_ms": 1.445,
+    "dense_ms": 2.721,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "572989846aef051400154fc3",
+    "topic": "Prime number",
+    "gold": "Prime_number/16",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.262097,
+    "oracle_ms": 35.471,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/16",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 35.599,
+    "bm_ms": 0.743,
+    "dense_ms": 2.391,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57299c2c6aef051400155024",
+    "topic": "Prime number",
+    "gold": "Prime_number/25",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.347826
+    },
+    "margin": 20.108934,
+    "oracle_ms": 30.919,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/25",
+    "selected": {
+      "em": 0,
+      "f1": 0.347826
+    },
+    "selected_ms": 41.847,
+    "bm_ms": 0.683,
+    "dense_ms": 2.345,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572985011d04691400779502",
+    "topic": "Prime number",
+    "gold": "Prime_number/14",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 27.913822,
+    "oracle_ms": 32.335,
+    "bm": 1,
+    "dense": 4,
+    "rrf": 2,
+    "chosen": "Prime_number/5",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 47.236,
+    "bm_ms": 0.568,
+    "dense_ms": 2.161,
+    "fusion_only_ms": 0.051
+  },
+  {
+    "id": "57296d571d04691400779413",
+    "topic": "Prime number",
+    "gold": "Prime_number/0",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 17.001374,
+    "oracle_ms": 42.861,
+    "bm": 5,
+    "dense": 1,
+    "rrf": 3,
+    "chosen": "Prime_number/6",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 51.682,
+    "bm_ms": 0.86,
+    "dense_ms": 2.811,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "5729727baf94a219006aa439",
+    "topic": "Prime number",
+    "gold": "Prime_number/3",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.641932,
+    "oracle_ms": 23.637,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Prime_number/3",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 30.332,
+    "bm_ms": 0.766,
+    "dense_ms": 3.011,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "5a893bd73b2508001a72a549",
+    "topic": "Prime number",
+    "gold": "Prime_number/19",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 18.451887,
+    "oracle_ms": 28.112
+  },
+  {
+    "id": "5a89128d3b2508001a72a497",
+    "topic": "Prime number",
+    "gold": "Prime_number/1",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 13.01533,
+    "oracle_ms": 42.515
+  },
+  {
+    "id": "5a89320b3b2508001a72a510",
+    "topic": "Prime number",
+    "gold": "Prime_number/13",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 17.308597,
+    "oracle_ms": 41.047
+  },
+  {
+    "id": "5a894a483b2508001a72a5ac",
+    "topic": "Prime number",
+    "gold": "Prime_number/29",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.787431,
+    "oracle_ms": 24.114
+  },
+  {
+    "id": "5a8933ed3b2508001a72a517",
+    "topic": "Prime number",
+    "gold": "Prime_number/14",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 27.153729,
+    "oracle_ms": 31.509
+  },
+  {
+    "id": "5a894a483b2508001a72a5af",
+    "topic": "Prime number",
+    "gold": "Prime_number/29",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.605697,
+    "oracle_ms": 36.745
+  },
+  {
+    "id": "57298ef11d0469140077952f",
+    "topic": "Prime number",
+    "gold": "Prime_number/17",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.127378,
+    "oracle_ms": 33.486
+  },
+  {
+    "id": "57298ef11d04691400779530",
+    "topic": "Prime number",
+    "gold": "Prime_number/17",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.319786,
+    "oracle_ms": 30.391
+  },
+  {
+    "id": "57299021af94a219006aa50d",
+    "topic": "Prime number",
+    "gold": "Prime_number/18",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 20.757584,
+    "oracle_ms": 34.848
+  },
+  {
+    "id": "57297547af94a219006aa45c",
+    "topic": "Prime number",
+    "gold": "Prime_number/5",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.387922,
+    "oracle_ms": 41.727
+  },
+  {
+    "id": "5a8919843b2508001a72a4c0",
+    "topic": "Prime number",
+    "gold": "Prime_number/5",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 19.208377,
+    "oracle_ms": 27.586
+  },
+  {
+    "id": "5a8943753b2508001a72a574",
+    "topic": "Prime number",
+    "gold": "Prime_number/23",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.394863,
+    "oracle_ms": 52.21
+  },
+  {
+    "id": "5a892b473b2508001a72a4e6",
+    "topic": "Prime number",
+    "gold": "Prime_number/9",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.620608,
+    "oracle_ms": 51.018
+  },
+  {
+    "id": "5a8940ba3b2508001a72a55d",
+    "topic": "Prime number",
+    "gold": "Prime_number/21",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 17.730924,
+    "oracle_ms": 42.278
+  },
+  {
+    "id": "572ffd75b2c2fd14005686e9",
+    "topic": "Rhine",
+    "gold": "Rhine/28",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.812042,
+    "oracle_ms": 23.883
+  },
+  {
+    "id": "572f60f4947a6a140053c8ee",
+    "topic": "Rhine",
+    "gold": "Rhine/9",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.086397,
+    "oracle_ms": 33.927
+  },
+  {
+    "id": "572ffb02b2c2fd14005686b8",
+    "topic": "Rhine",
+    "gold": "Rhine/25",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.375
+    },
+    "margin": 18.830567,
+    "oracle_ms": 34.464
+  },
+  {
+    "id": "572ffb02b2c2fd14005686b9",
+    "topic": "Rhine",
+    "gold": "Rhine/25",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.262007,
+    "oracle_ms": 32.361
+  },
+  {
+    "id": "5ad28a54d7d075001a4299a8",
+    "topic": "Rhine",
+    "gold": "Rhine/19",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.510994,
+    "oracle_ms": 22.407
+  },
+  {
+    "id": "5ad2b5ddd7d075001a429ff5",
+    "topic": "Rhine",
+    "gold": "Rhine/38",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 18.2699,
+    "oracle_ms": 23.9
+  },
+  {
+    "id": "5ad2afe2d7d075001a429f1b",
+    "topic": "Rhine",
+    "gold": "Rhine/35",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.017552,
+    "oracle_ms": 46.693
+  },
+  {
+    "id": "5ad2741ed7d075001a4294d4",
+    "topic": "Rhine",
+    "gold": "Rhine/8",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.29849,
+    "oracle_ms": 38.265
+  },
+  {
+    "id": "572feddda23a5019007fcb5f",
+    "topic": "Rhine",
+    "gold": "Rhine/10",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.442004,
+    "oracle_ms": 28.796,
+    "bm": 1,
+    "dense": 2,
+    "rrf": 1,
+    "chosen": "Rhine/10",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 27.726,
+    "bm_ms": 0.75,
+    "dense_ms": 2.593,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572f6a0ba23a5019007fc5eb",
+    "topic": "Rhine",
+    "gold": "Rhine/12",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.859197,
+    "oracle_ms": 28.447,
+    "bm": 1,
+    "dense": 5,
+    "rrf": 1,
+    "chosen": "Rhine/12",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 29.005,
+    "bm_ms": 0.586,
+    "dense_ms": 2.22,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57300bf504bcaa1900d77088",
+    "topic": "Rhine",
+    "gold": "Rhine/42",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.6
+    },
+    "margin": 15.446497,
+    "oracle_ms": 47.881,
+    "bm": 5,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Rhine/42",
+    "selected": {
+      "em": 0,
+      "f1": 0.6
+    },
+    "selected_ms": 49.318,
+    "bm_ms": 0.731,
+    "dense_ms": 2.354,
+    "fusion_only_ms": 0.047
+  },
+  {
+    "id": "573007fab2c2fd140056876e",
+    "topic": "Rhine",
+    "gold": "Rhine/36",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 7.726218,
+    "oracle_ms": 43.706,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Rhine/36",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 46.057,
+    "bm_ms": 0.668,
+    "dense_ms": 2.403,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "572ff35f947a6a140053ce68",
+    "topic": "Rhine",
+    "gold": "Rhine/14",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 28.220553,
+    "oracle_ms": 29.23,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Rhine/14",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 28.161,
+    "bm_ms": 1.006,
+    "dense_ms": 2.445,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572ffa79a23a5019007fcbec",
+    "topic": "Rhine",
+    "gold": "Rhine/24",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.541617,
+    "oracle_ms": 35.011,
+    "bm": 1,
+    "dense": 7,
+    "rrf": 1,
+    "chosen": "Rhine/24",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 54.154,
+    "bm_ms": 0.663,
+    "dense_ms": 2.495,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "572f64ccb2c2fd14005680b7",
+    "topic": "Rhine",
+    "gold": "Rhine/10",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.890015,
+    "oracle_ms": 23.856,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Rhine/10",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 27.854,
+    "bm_ms": 0.756,
+    "dense_ms": 2.296,
+    "fusion_only_ms": 0.051
+  },
+  {
+    "id": "572f64ccb2c2fd14005680b9",
+    "topic": "Rhine",
+    "gold": "Rhine/10",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.979038,
+    "oracle_ms": 27.591,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Rhine/10",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 29.666,
+    "bm_ms": 0.722,
+    "dense_ms": 2.661,
+    "fusion_only_ms": 0.033
+  },
+  {
+    "id": "572ffc0f947a6a140053cef0",
+    "topic": "Rhine",
+    "gold": "Rhine/26",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.8
+    },
+    "margin": 23.412358,
+    "oracle_ms": 40.157,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Rhine/26",
+    "selected": {
+      "em": 0,
+      "f1": 0.8
+    },
+    "selected_ms": 36.052,
+    "bm_ms": 0.687,
+    "dense_ms": 2.119,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572f59b4a23a5019007fc58b",
+    "topic": "Rhine",
+    "gold": "Rhine/7",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 17.586384,
+    "oracle_ms": 37.875,
+    "bm": 5,
+    "dense": 2,
+    "rrf": 2,
+    "chosen": "Rhine/6",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 44.379,
+    "bm_ms": 1.115,
+    "dense_ms": 3.005,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "573009a004bcaa1900d77051",
+    "topic": "Rhine",
+    "gold": "Rhine/39",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.313692,
+    "oracle_ms": 52.757,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Rhine/39",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 52.324,
+    "bm_ms": 1.138,
+    "dense_ms": 3.141,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "5730069004bcaa1900d77031",
+    "topic": "Rhine",
+    "gold": "Rhine/34",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 18.226937,
+    "oracle_ms": 45.512,
+    "bm": 2,
+    "dense": 27,
+    "rrf": 9,
+    "chosen": "Rhine/18",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 55.151,
+    "bm_ms": 0.573,
+    "dense_ms": 2.294,
+    "fusion_only_ms": 0.036
+  },
+  {
+    "id": "5ad2649ad7d075001a429162",
+    "topic": "Rhine",
+    "gold": "Rhine/2",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.378531,
+    "oracle_ms": 35.379
+  },
+  {
+    "id": "5ad2b72fd7d075001a42a023",
+    "topic": "Rhine",
+    "gold": "Rhine/39",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.512646,
+    "oracle_ms": 45.261
+  },
+  {
+    "id": "5ad268a9d7d075001a429281",
+    "topic": "Rhine",
+    "gold": "Rhine/4",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 6.419571,
+    "oracle_ms": 38.567
+  },
+  {
+    "id": "5ad2bcdfd7d075001a42a0b0",
+    "topic": "Rhine",
+    "gold": "Rhine/43",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 24.310793,
+    "oracle_ms": 33.576
+  },
+  {
+    "id": "5ad26d27d7d075001a4293c4",
+    "topic": "Rhine",
+    "gold": "Rhine/6",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.939958,
+    "oracle_ms": 41.222
+  },
+  {
+    "id": "5ad2660dd7d075001a4291d8",
+    "topic": "Rhine",
+    "gold": "Rhine/3",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.082826,
+    "oracle_ms": 40.249
+  },
+  {
+    "id": "5709686c200fba1400367f78",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/12",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.837525,
+    "oracle_ms": 37.646
+  },
+  {
+    "id": "570953a7efce8f15003a7dfe",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/5",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.679152,
+    "oracle_ms": 31.279
+  },
+  {
+    "id": "57097051ed30961900e84134",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/17",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.216659,
+    "oracle_ms": 37.367
+  },
+  {
+    "id": "57092322efce8f15003a7db0",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/0",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 27.102415,
+    "oracle_ms": 27.434
+  },
+  {
+    "id": "5a2c0fb8bfd06b001a5ae9bb",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/17",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 25.003849,
+    "oracle_ms": 37.856
+  },
+  {
+    "id": "5a2c0fb8bfd06b001a5ae9b9",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/17",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 25.876639,
+    "oracle_ms": 32.301
+  },
+  {
+    "id": "5a2c30dabfd06b001a5aea2d",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/12",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 25.409453,
+    "oracle_ms": 24.271
+  },
+  {
+    "id": "5a2c08aebfd06b001a5ae989",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/0",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 26.779293,
+    "oracle_ms": 18.841
+  },
+  {
+    "id": "570961aa200fba1400367f16",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/7",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.559427,
+    "oracle_ms": 60.026,
+    "bm": 1,
+    "dense": 5,
+    "rrf": 3,
+    "chosen": "Sky_(United_Kingdom)/11",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 37.402,
+    "bm_ms": 0.784,
+    "dense_ms": 2.836,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57094ca7efce8f15003a7dd9",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/3",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 20.845138,
+    "oracle_ms": 44.176,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/3",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 43.57,
+    "bm_ms": 0.697,
+    "dense_ms": 2.477,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57097d63ed30961900e841ff",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/21",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.790957,
+    "oracle_ms": 26.232,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/21",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 26.74,
+    "bm_ms": 0.813,
+    "dense_ms": 2.386,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57097c8fed30961900e841f6",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/20",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.52953,
+    "oracle_ms": 29.884,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/20",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 31.087,
+    "bm_ms": 0.67,
+    "dense_ms": 2.367,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57097c8fed30961900e841f4",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/20",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 21.159115,
+    "oracle_ms": 23.982,
+    "bm": 1,
+    "dense": 3,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/20",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 39.43,
+    "bm_ms": 0.762,
+    "dense_ms": 2.855,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57094a79efce8f15003a7dc7",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/1",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 16.574811,
+    "oracle_ms": 32.231,
+    "bm": 5,
+    "dense": 1,
+    "rrf": 2,
+    "chosen": "Sky_(United_Kingdom)/15",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 60.292,
+    "bm_ms": 0.67,
+    "dense_ms": 2.833,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "570963a5200fba1400367f33",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/8",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.745755,
+    "oracle_ms": 25.492,
+    "bm": 2,
+    "dense": 1,
+    "rrf": 2,
+    "chosen": "Sky_(United_Kingdom)/0",
+    "selected": {
+      "em": 0,
+      "f1": 0.857143
+    },
+    "selected_ms": 27.731,
+    "bm_ms": 0.577,
+    "dense_ms": 2.37,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57097d63ed30961900e841fd",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/21",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.571429
+    },
+    "margin": 16.006252,
+    "oracle_ms": 26.413,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/21",
+    "selected": {
+      "em": 0,
+      "f1": 0.571429
+    },
+    "selected_ms": 27.675,
+    "bm_ms": 0.712,
+    "dense_ms": 2.443,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57094b4f9928a814004714f7",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/2",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 15.715634,
+    "oracle_ms": 36.755,
+    "bm": 1,
+    "dense": 3,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/2",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 36.99,
+    "bm_ms": 1.147,
+    "dense_ms": 2.894,
+    "fusion_only_ms": 0.063
+  },
+  {
+    "id": "57097b50200fba140036804e",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/19",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.5
+    },
+    "margin": 21.98318,
+    "oracle_ms": 33.369,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/19",
+    "selected": {
+      "em": 0,
+      "f1": 0.5
+    },
+    "selected_ms": 28.187,
+    "bm_ms": 0.83,
+    "dense_ms": 2.411,
+    "fusion_only_ms": 0.036
+  },
+  {
+    "id": "57094b4f9928a814004714f9",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/2",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 19.641623,
+    "oracle_ms": 19.922,
+    "bm": 1,
+    "dense": 3,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/2",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 23.1,
+    "bm_ms": 0.37,
+    "dense_ms": 1.927,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57097d63ed30961900e841fc",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/21",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.364002,
+    "oracle_ms": 25.736,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "Sky_(United_Kingdom)/21",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 27.833,
+    "bm_ms": 0.803,
+    "dense_ms": 2.412,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "5a2c31abbfd06b001a5aea36",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/9",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.262675,
+    "oracle_ms": 47.036
+  },
+  {
+    "id": "5a2c14b4bfd06b001a5ae9d7",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/2",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 14.61314,
+    "oracle_ms": 35.125
+  },
+  {
+    "id": "5a2c0a5abfd06b001a5ae993",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/15",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 15.815715,
+    "oracle_ms": 69.313
+  },
+  {
+    "id": "5a2c36c4bfd06b001a5aea68",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/14",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 17.150392,
+    "oracle_ms": 36.21
+  },
+  {
+    "id": "5a2c3a5cbfd06b001a5aea7b",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/4",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 25.092181,
+    "oracle_ms": 26.5
+  },
+  {
+    "id": "5a2c1397bfd06b001a5ae9cb",
+    "topic": "Sky (United Kingdom)",
+    "gold": "Sky_(United_Kingdom)/20",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 20.106165,
+    "oracle_ms": 24.244
+  },
+  {
+    "id": "5728510f4b864d1900164937",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/13",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.52513,
+    "oracle_ms": 23.913,
+    "bm": 2,
+    "dense": 2,
+    "rrf": 2,
+    "chosen": "University_of_Chicago/14",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 20.771,
+    "bm_ms": 1.057,
+    "dense_ms": 2.635,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "57284618ff5b5019007da0a9",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/6",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.8
+    },
+    "margin": 23.366274,
+    "oracle_ms": 28.453,
+    "bm": 23,
+    "dense": 2,
+    "rrf": 6,
+    "chosen": "University_of_Chicago/19",
+    "selected": {
+      "em": 0,
+      "f1": 0.2
+    },
+    "selected_ms": 39.785,
+    "bm_ms": 0.654,
+    "dense_ms": 2.323,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57283f014b864d19001647e8",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/2",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 25.314902,
+    "oracle_ms": 24.842,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/2",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 31.64,
+    "bm_ms": 0.607,
+    "dense_ms": 2.255,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57286951ff5b5019007da20f",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/27",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 24.436769,
+    "oracle_ms": 31.503,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/27",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 34.057,
+    "bm_ms": 0.621,
+    "dense_ms": 2.245,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "5728659f4b864d190016498c",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/23",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.897188,
+    "oracle_ms": 47.016,
+    "bm": 1,
+    "dense": 2,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/23",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 36.989,
+    "bm_ms": 0.725,
+    "dense_ms": 2.218,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "5728683b3acd2414000df9af",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/26",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.347705,
+    "oracle_ms": 48.965,
+    "bm": 3,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/26",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 40.384,
+    "bm_ms": 1.061,
+    "dense_ms": 2.639,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57286d7d4b864d19001649e3",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/30",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.899298,
+    "oracle_ms": 26.011,
+    "bm": 7,
+    "dense": 2,
+    "rrf": 2,
+    "chosen": "University_of_Chicago/0",
+    "selected": {
+      "em": 0,
+      "f1": 0
+    },
+    "selected_ms": 37.139,
+    "bm_ms": 0.795,
+    "dense_ms": 2.205,
+    "fusion_only_ms": 0.049
+  },
+  {
+    "id": "57284618ff5b5019007da0ab",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/6",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 23.97246,
+    "oracle_ms": 25.959,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/6",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 22.025,
+    "bm_ms": 0.741,
+    "dense_ms": 2.623,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "572863363acd2414000df987",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/21",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 27.111891,
+    "oracle_ms": 35.586,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/21",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 54.551,
+    "bm_ms": 1.255,
+    "dense_ms": 3.274,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57283c464b864d19001647ca",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/0",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 22.801339,
+    "oracle_ms": 37.626,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/0",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 37.465,
+    "bm_ms": 0.939,
+    "dense_ms": 2.317,
+    "fusion_only_ms": 0.048
+  },
+  {
+    "id": "57286ab72ca10214002da31e",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/28",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 27.033873,
+    "oracle_ms": 34.813,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/28",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 35.296,
+    "bm_ms": 0.91,
+    "dense_ms": 2.264,
+    "fusion_only_ms": 0.05
+  },
+  {
+    "id": "57284142ff5b5019007da00e",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/3",
+    "split": "test",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.098073,
+    "oracle_ms": 48.431,
+    "bm": 1,
+    "dense": 1,
+    "rrf": 1,
+    "chosen": "University_of_Chicago/3",
+    "selected": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "selected_ms": 40.764,
+    "bm_ms": 0.704,
+    "dense_ms": 2.647,
+    "fusion_only_ms": 0.051
+  },
+  {
+    "id": "5acf8c4b77cf76001a6851bc",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/11",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 21.300149,
+    "oracle_ms": 29.11
+  },
+  {
+    "id": "5acf9d3477cf76001a685514",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/21",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 26.056257,
+    "oracle_ms": 43.127
+  },
+  {
+    "id": "5acfa31377cf76001a685685",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/29",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 20.996546,
+    "oracle_ms": 35.1
+  },
+  {
+    "id": "5acf879f77cf76001a68511f",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/8",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 24.26421,
+    "oracle_ms": 66.833
+  },
+  {
+    "id": "5acf9bcf77cf76001a68547c",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/20",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.587201,
+    "oracle_ms": 101.743
+  },
+  {
+    "id": "5acfa09277cf76001a6855cb",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/25",
+    "split": "test",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 22.110672,
+    "oracle_ms": 33.042
+  },
+  {
+    "id": "572843304b864d190016484b",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/4",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 17.803213,
+    "oracle_ms": 73.86
+  },
+  {
+    "id": "5728667eff5b5019007da1fc",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/24",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 24.767696,
+    "oracle_ms": 20.844
+  },
+  {
+    "id": "572853e8ff5b5019007da18a",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/15",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 0,
+      "f1": 0.5
+    },
+    "margin": 21.878186,
+    "oracle_ms": 30.327
+  },
+  {
+    "id": "57286ec63acd2414000df9d3",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/31",
+    "split": "cal",
+    "answerable": true,
+    "oracle": {
+      "em": 1,
+      "f1": 1.0
+    },
+    "margin": 26.048788,
+    "oracle_ms": 46.923
+  },
+  {
+    "id": "5acf86ff77cf76001a6850fc",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/7",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 24.53399,
+    "oracle_ms": 38.786
+  },
+  {
+    "id": "5acf9f9877cf76001a6855b6",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/24",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 20.889136,
+    "oracle_ms": 22.73
+  },
+  {
+    "id": "5acf86ff77cf76001a6850fa",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/7",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 27.208574,
+    "oracle_ms": 36.769
+  },
+  {
+    "id": "5acf9a5277cf76001a685420",
+    "topic": "University of Chicago",
+    "gold": "University_of_Chicago/18",
+    "split": "cal",
+    "answerable": false,
+    "oracle": {
+      "em": 0,
+      "f1": 0
+    },
+    "margin": 19.725586,
+    "oracle_ms": 48.386
+  }
+]

@@ -1,0 +1,876 @@
+{
+  "n": 96,
+  "top1": 89,
+  "before": 77,
+  "improved": 14,
+  "lost": 2,
+  "reader_em": 0.770833,
+  "reader_f1": 0.838136,
+  "median_overhead_ms": 96.284,
+  "rows": [
+    {
+      "id": "56e16182e3433e1400422e28",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/0",
+      "ms": 52.101,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1b169cd28a01900c67a75",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/15",
+      "ms": 106.132,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1ee4de3433e1400423210",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/38",
+      "ms": 62.533,
+      "em": 0,
+      "f1": 0.352941
+    },
+    {
+      "id": "56e1f10ee3433e1400423225",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/40",
+      "ms": 66.258,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1a38de3433e1400423060",
+      "before": false,
+      "after": true,
+      "doc": "Computational_complexity_theory/10",
+      "ms": 70.319,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1c7e2cd28a01900c67b75",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/28",
+      "ms": 88.351,
+      "em": 0,
+      "f1": 0.4
+    },
+    {
+      "id": "56e1dc62cd28a01900c67bcc",
+      "before": false,
+      "after": true,
+      "doc": "Computational_complexity_theory/33",
+      "ms": 96.393,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "56e1b355e3433e14004230b1",
+      "before": false,
+      "after": true,
+      "doc": "Computational_complexity_theory/16",
+      "ms": 88.081,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "56e1b754cd28a01900c67ac0",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/18",
+      "ms": 43.124,
+      "em": 0,
+      "f1": 0.266667
+    },
+    {
+      "id": "56e1c4fce3433e1400423152",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/26",
+      "ms": 89.248,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e1ba41cd28a01900c67ae1",
+      "before": true,
+      "after": true,
+      "doc": "Computational_complexity_theory/20",
+      "ms": 78.547,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "56e16839cd28a01900c67889",
+      "before": true,
+      "after": false,
+      "doc": "Computational_complexity_theory/18",
+      "ms": 61.437,
+      "em": 0,
+      "f1": 0.666667
+    },
+    {
+      "id": "572750e8dd62a815002e9af3",
+      "before": true,
+      "after": true,
+      "doc": "Construction/13",
+      "ms": 68.154,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572751b4708984140094dc1b",
+      "before": true,
+      "after": true,
+      "doc": "Construction/14",
+      "ms": 77.952,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57274e975951b619008f87fa",
+      "before": true,
+      "after": true,
+      "doc": "Construction/10",
+      "ms": 67.574,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572751b4708984140094dc1f",
+      "before": true,
+      "after": true,
+      "doc": "Construction/14",
+      "ms": 82.269,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5727565ef1498d1400e8f674",
+      "before": true,
+      "after": true,
+      "doc": "Construction/20",
+      "ms": 76.13,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572742bd5951b619008f8787",
+      "before": true,
+      "after": true,
+      "doc": "Construction/6",
+      "ms": 62.389,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57273a465951b619008f8701",
+      "before": true,
+      "after": true,
+      "doc": "Construction/0",
+      "ms": 68.312,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572744aff1498d1400e8f588",
+      "before": true,
+      "after": true,
+      "doc": "Construction/7",
+      "ms": 75.822,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572755b7708984140094dc4f",
+      "before": true,
+      "after": true,
+      "doc": "Construction/19",
+      "ms": 53.385,
+      "em": 0,
+      "f1": 0.666667
+    },
+    {
+      "id": "572756fe708984140094dc71",
+      "before": true,
+      "after": true,
+      "doc": "Construction/21",
+      "ms": 67.597,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57275411dd62a815002e9b33",
+      "before": true,
+      "after": true,
+      "doc": "Construction/17",
+      "ms": 63.863,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57274046dd62a815002e9a12",
+      "before": true,
+      "after": true,
+      "doc": "Construction/5",
+      "ms": 82.656,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572686ac5951b619008f75ad",
+      "before": false,
+      "after": true,
+      "doc": "Geology/23",
+      "ms": 95.373,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572669a9dd62a815002e8418",
+      "before": true,
+      "after": true,
+      "doc": "Geology/7",
+      "ms": 65.748,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572673f5708984140094c69d",
+      "before": true,
+      "after": true,
+      "doc": "Geology/12",
+      "ms": 168.945,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57268220f1498d1400e8e216",
+      "before": true,
+      "after": true,
+      "doc": "Geology/20",
+      "ms": 109.291,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57267947f1498d1400e8e0ed",
+      "before": true,
+      "after": true,
+      "doc": "Geology/15",
+      "ms": 70.136,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572669a9dd62a815002e8416",
+      "before": true,
+      "after": true,
+      "doc": "Geology/7",
+      "ms": 152.882,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57267947f1498d1400e8e0ee",
+      "before": false,
+      "after": true,
+      "doc": "Geology/15",
+      "ms": 94.124,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572686ac5951b619008f75aa",
+      "before": true,
+      "after": true,
+      "doc": "Geology/23",
+      "ms": 118.655,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572657d9dd62a815002e8231",
+      "before": true,
+      "after": true,
+      "doc": "Geology/0",
+      "ms": 157.596,
+      "em": 0,
+      "f1": 0.4
+    },
+    {
+      "id": "57268066708984140094c825",
+      "before": true,
+      "after": true,
+      "doc": "Geology/19",
+      "ms": 103.071,
+      "em": 0,
+      "f1": 0.888889
+    },
+    {
+      "id": "572665ff708984140094c4c6",
+      "before": true,
+      "after": true,
+      "doc": "Geology/5",
+      "ms": 163.627,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57265d08708984140094c399",
+      "before": true,
+      "after": true,
+      "doc": "Geology/1",
+      "ms": 89.417,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572634a789a1e219009ac56f",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/1",
+      "ms": 79.838,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726378238643c19005ad315",
+      "before": false,
+      "after": true,
+      "doc": "Packet_switching/4",
+      "ms": 128.676,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "57263c78ec44d21400f3dc7b",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/8",
+      "ms": 110.004,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57263dcd89a1e219009ac5a4",
+      "before": false,
+      "after": false,
+      "doc": "Geology/8",
+      "ms": 71.579,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "572629c6271a42140099d6a6",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/4",
+      "ms": 94.392,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726378238643c19005ad314",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/4",
+      "ms": 87.583,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726356938643c19005ad300",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/2",
+      "ms": 128.404,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726431aec44d21400f3dd16",
+      "before": false,
+      "after": true,
+      "doc": "Packet_switching/15",
+      "ms": 89.905,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726219489a1e219009ac2d0",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/2",
+      "ms": 93.192,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5726472bdd62a815002e8045",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/20",
+      "ms": 108.58,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725d34089a1e219009abf52",
+      "before": true,
+      "after": true,
+      "doc": "Packet_switching/0",
+      "ms": 91.546,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5725d34089a1e219009abf51",
+      "before": false,
+      "after": true,
+      "doc": "Packet_switching/0",
+      "ms": 124.249,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57299a6f6aef051400155018",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/24",
+      "ms": 299.282,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57297781af94a219006aa4a7",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/6",
+      "ms": 98.945,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572987e46aef051400154fa6",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/15",
+      "ms": 100.78,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "572978f91d046914007794d7",
+      "before": true,
+      "after": false,
+      "doc": "Prime_number/6",
+      "ms": 121.347,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "572970c11d04691400779466",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/2",
+      "ms": 155.978,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57297a276aef051400154f89",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/8",
+      "ms": 96.174,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57299ec43f37b3190047850d",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/27",
+      "ms": 99.306,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572989846aef051400154fc3",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/16",
+      "ms": 113.717,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57299c2c6aef051400155024",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/25",
+      "ms": 67.844,
+      "em": 0,
+      "f1": 0.347826
+    },
+    {
+      "id": "572985011d04691400779502",
+      "before": false,
+      "after": true,
+      "doc": "Prime_number/14",
+      "ms": 85.507,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57296d571d04691400779413",
+      "before": false,
+      "after": true,
+      "doc": "Prime_number/0",
+      "ms": 111.67,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5729727baf94a219006aa439",
+      "before": true,
+      "after": true,
+      "doc": "Prime_number/3",
+      "ms": 122.738,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572feddda23a5019007fcb5f",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/10",
+      "ms": 104.951,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572f6a0ba23a5019007fc5eb",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/12",
+      "ms": 232.252,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57300bf504bcaa1900d77088",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/42",
+      "ms": 111.023,
+      "em": 0,
+      "f1": 0.6
+    },
+    {
+      "id": "573007fab2c2fd140056876e",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/36",
+      "ms": 90.439,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572ff35f947a6a140053ce68",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/14",
+      "ms": 63.374,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572ffa79a23a5019007fcbec",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/24",
+      "ms": 107.767,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b7",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/10",
+      "ms": 96.555,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b9",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/10",
+      "ms": 103.831,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572ffc0f947a6a140053cef0",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/26",
+      "ms": 82.093,
+      "em": 0,
+      "f1": 0.8
+    },
+    {
+      "id": "572f59b4a23a5019007fc58b",
+      "before": false,
+      "after": false,
+      "doc": "Rhine/6",
+      "ms": 91.493,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "573009a004bcaa1900d77051",
+      "before": true,
+      "after": true,
+      "doc": "Rhine/39",
+      "ms": 94.667,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5730069004bcaa1900d77031",
+      "before": false,
+      "after": false,
+      "doc": "Rhine/20",
+      "ms": 231.247,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570961aa200fba1400367f16",
+      "before": false,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/7",
+      "ms": 131.946,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57094ca7efce8f15003a7dd9",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/3",
+      "ms": 119.011,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57097d63ed30961900e841ff",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/21",
+      "ms": 163.231,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57097c8fed30961900e841f6",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/20",
+      "ms": 78.618,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57097c8fed30961900e841f4",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/20",
+      "ms": 127.279,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57094a79efce8f15003a7dc7",
+      "before": false,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/1",
+      "ms": 149.295,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "570963a5200fba1400367f33",
+      "before": false,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/8",
+      "ms": 95.696,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57097d63ed30961900e841fd",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/21",
+      "ms": 152.952,
+      "em": 0,
+      "f1": 0.571429
+    },
+    {
+      "id": "57094b4f9928a814004714f7",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/2",
+      "ms": 146.121,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57097b50200fba140036804e",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/19",
+      "ms": 108.848,
+      "em": 0,
+      "f1": 0.5
+    },
+    {
+      "id": "57094b4f9928a814004714f9",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/2",
+      "ms": 120.119,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57097d63ed30961900e841fc",
+      "before": true,
+      "after": true,
+      "doc": "Sky_(United_Kingdom)/21",
+      "ms": 90.089,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5728510f4b864d1900164937",
+      "before": false,
+      "after": false,
+      "doc": "University_of_Chicago/14",
+      "ms": 82.979,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57284618ff5b5019007da0a9",
+      "before": false,
+      "after": false,
+      "doc": "University_of_Chicago/7",
+      "ms": 229.838,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "57283f014b864d19001647e8",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/2",
+      "ms": 112.242,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57286951ff5b5019007da20f",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/27",
+      "ms": 77.201,
+      "em": 0,
+      "f1": 0
+    },
+    {
+      "id": "5728659f4b864d190016498c",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/23",
+      "ms": 103.263,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "5728683b3acd2414000df9af",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/26",
+      "ms": 109.71,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57286d7d4b864d19001649e3",
+      "before": false,
+      "after": true,
+      "doc": "University_of_Chicago/30",
+      "ms": 63.679,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57284618ff5b5019007da0ab",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/6",
+      "ms": 180.162,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "572863363acd2414000df987",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/21",
+      "ms": 224.906,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57283c464b864d19001647ca",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/0",
+      "ms": 219.445,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57286ab72ca10214002da31e",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/28",
+      "ms": 101.444,
+      "em": 1,
+      "f1": 1.0
+    },
+    {
+      "id": "57284142ff5b5019007da00e",
+      "before": true,
+      "after": true,
+      "doc": "University_of_Chicago/3",
+      "ms": 133.427,
+      "em": 1,
+      "f1": 1.0
+    }
+  ]
+}

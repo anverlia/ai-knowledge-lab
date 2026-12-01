@@ -1,0 +1,282 @@
+{
+  "language": [
+    {
+      "gold": "LAB-101",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": false,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-101",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-101",
+      "kind": "pt_pt",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-102",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-102",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-102",
+      "kind": "pt_pt",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-103",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-103",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-103",
+      "kind": "pt_pt",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-104",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-104",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-104",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": false,
+      "hybrid_hit": false
+    },
+    {
+      "gold": "LAB-105",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-105",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-105",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": false
+    },
+    {
+      "gold": "LAB-106",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-106",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-106",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-107",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-107",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-107",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-108",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-108",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": false,
+      "hybrid_hit": false
+    },
+    {
+      "gold": "LAB-108",
+      "kind": "pt_pt",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-109",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-109",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": false,
+      "hybrid_hit": false
+    },
+    {
+      "gold": "LAB-109",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": false
+    },
+    {
+      "gold": "LAB-110",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-110",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-110",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": false,
+      "hybrid_hit": false
+    },
+    {
+      "gold": "LAB-111",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-111",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-111",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": false
+    },
+    {
+      "gold": "LAB-112",
+      "kind": "id",
+      "lexical_hit": true,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-112",
+      "kind": "zh_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    },
+    {
+      "gold": "LAB-112",
+      "kind": "pt_pt",
+      "lexical_hit": false,
+      "dense_hit": true,
+      "hybrid_hit": true
+    }
+  ],
+  "governance": [
+    {
+      "case": "expired",
+      "raw_top": 0,
+      "prefilter": 1,
+      "postfilter": null
+    },
+    {
+      "case": "other_tenant",
+      "raw_top": 0,
+      "prefilter": 1,
+      "postfilter": null
+    },
+    {
+      "case": "future",
+      "raw_top": 0,
+      "prefilter": 1,
+      "postfilter": null
+    },
+    {
+      "case": "withdrawn",
+      "raw_top": 0,
+      "prefilter": 1,
+      "postfilter": null
+    }
+  ]
+}

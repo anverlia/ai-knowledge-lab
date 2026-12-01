@@ -1,0 +1,54 @@
+{
+  "n": 252,
+  "questions": 96,
+  "dimension": 384,
+  "faiss": "1.13.2",
+  "exact_source_hit5": 86,
+  "hnsw": [
+    {
+      "ef": 8,
+      "batch_ms": 0.333,
+      "neighbor_recall5": 0.954167,
+      "source_hit5": 83
+    },
+    {
+      "ef": 32,
+      "batch_ms": 0.736,
+      "neighbor_recall5": 0.997917,
+      "source_hit5": 85
+    },
+    {
+      "ef": 64,
+      "batch_ms": 1.293,
+      "neighbor_recall5": 1.0,
+      "source_hit5": 86
+    }
+  ],
+  "chunk": {
+    "window_words": 80,
+    "overlap_words": 20,
+    "segments": 532,
+    "source_hit1": 67,
+    "source_hit5": 89,
+    "vectors_bytes": 817152
+  },
+  "sqlite_version": "3.53.1",
+  "sqlite_vec": "0.1.6",
+  "sqlite_vec_lifecycle": {
+    "reopened": [
+      101,
+      102
+    ],
+    "rolled_back": [
+      101,
+      102
+    ],
+    "revised": [
+      103,
+      102
+    ],
+    "withdrawn": [
+      102
+    ]
+  }
+}

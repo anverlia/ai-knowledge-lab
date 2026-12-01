@@ -1,0 +1,74 @@
+[
+  [
+    "LAB-101",
+    "O pedido de reembolso de viagem deve incluir os comprovantes das despesas.",
+    "报销出差费用要附什么材料？",
+    "O que anexar quando se pede devolução de gastos numa viagem?"
+  ],
+  [
+    "LAB-102",
+    "Para reservar uma sala de reunião, indique a duração e o número de participantes.",
+    "预订会议室要说明哪些人数和时间信息？",
+    "Que informações de tempo e lotação preciso para marcar uma reunião numa sala?"
+  ],
+  [
+    "LAB-103",
+    "Um livro emprestado da biblioteca interna deve ser devolvido em quinze dias.",
+    "从内部图书馆借的书多久要还？",
+    "Quanto tempo posso ficar com um livro retirado da biblioteca?"
+  ],
+  [
+    "LAB-104",
+    "A troca de endereço de entrega de material é feita antes da emissão da etiqueta.",
+    "什么时候还能修改物料收货地址？",
+    "Até que etapa posso mudar o destino de um pacote?"
+  ],
+  [
+    "LAB-105",
+    "O registro de entrada de visitantes exige o nome da pessoa anfitriã.",
+    "访客登记时需要提供哪位接待人的信息？",
+    "Quem devo identificar na recepção ao chegar como convidado?"
+  ],
+  [
+    "LAB-106",
+    "O cancelamento de inscrição no curso é aceito até dois dias antes da aula.",
+    "最迟何时能取消课程报名？",
+    "Qual o prazo para desistir da formação antes do encontro?"
+  ],
+  [
+    "LAB-107",
+    "O equipamento audiovisual da sala deve ser testado antes de iniciar a transmissão.",
+    "直播开始前需要检查什么设备？",
+    "O que se verifica antes de pôr um evento ao vivo no ar?"
+  ],
+  [
+    "LAB-108",
+    "Ao encerrar um projeto, arquive o resumo final e identifique o responsável pela guarda.",
+    "项目结项时应该归档什么，由谁保管？",
+    "O que guardar no arquivo quando acaba o projeto e quem fica com ele?"
+  ],
+  [
+    "LAB-109",
+    "A segunda via do crachá de acesso é retirada na recepção após confirmação da identidade.",
+    "补办门禁卡在哪里领取？",
+    "Onde retirar um novo cartão de identificação depois de perder o anterior?"
+  ],
+  [
+    "LAB-110",
+    "O inventário de móveis é revisto no último mês de cada trimestre.",
+    "办公家具清单多久盘点一次？",
+    "Quando acontece a conferência periódica das mesas e cadeiras?"
+  ],
+  [
+    "LAB-111",
+    "A solicitação de tradução deve informar o idioma de destino e o prazo de entrega.",
+    "申请翻译时需要写明哪些要求？",
+    "Quais dados incluir para encomendar a versão de um texto em outra língua?"
+  ],
+  [
+    "LAB-112",
+    "O orçamento para impressão de cartazes depende do tamanho e do número de cópias.",
+    "海报印刷报价取决于什么？",
+    "Que medidas e quantidade determinam o preço de imprimir pôsteres?"
+  ]
+]
