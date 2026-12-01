@@ -1,0 +1,102 @@
+[
+  [
+    "status",
+    "files staged modified untracked",
+    "Which command lists untracked files and staged changes?"
+  ],
+  [
+    "diff",
+    "compare changes between versions",
+    "Which command compares the changes in two versions of a file?"
+  ],
+  [
+    "log",
+    "chronological commit history",
+    "How do I inspect chronological commit history?"
+  ],
+  [
+    "show",
+    "inspect one object or commit",
+    "What displays a single commit with its patch?"
+  ],
+  [
+    "blame",
+    "line attribution author revision",
+    "Who last changed each line of this file?"
+  ],
+  [
+    "grep",
+    "search tracked contents matching pattern",
+    "How do I find a matching pattern inside tracked files?"
+  ],
+  [
+    "shortlog",
+    "summarize commit history by author",
+    "How do I summarize commits by author?"
+  ],
+  [
+    "describe",
+    "name revision using nearest reachable tag",
+    "How can I name a revision using a nearby tag?"
+  ],
+  [
+    "rev-parse",
+    "resolve revision to object identifier",
+    "How do I resolve a revision to its object identifier?"
+  ],
+  [
+    "ls-files",
+    "list files in index",
+    "Which command lists files recorded in the index?"
+  ],
+  [
+    "ls-tree",
+    "list contents of tree object",
+    "How can I list entries inside a tree object?"
+  ],
+  [
+    "cat-file",
+    "inspect size and type of object",
+    "How can I read the type and size of an object?"
+  ],
+  [
+    "merge-base",
+    "find common ancestor of commits",
+    "How do I find the common ancestor of two commits?"
+  ],
+  [
+    "for-each-ref",
+    "iterate and format refs",
+    "How can I iterate over refs and format them?"
+  ],
+  [
+    "show-ref",
+    "display local references and hashes",
+    "Where can I display local references and matching hashes?"
+  ],
+  [
+    "count-objects",
+    "count unpacked objects and disk consumption",
+    "How do I count unpacked objects and disk usage?"
+  ],
+  [
+    "remote",
+    "manage named upstream repository connections",
+    "How do I list named upstream repository connections?"
+  ],
+  [
+    "tag",
+    "manage named release tags",
+    "How do I list release tags?"
+  ],
+  [
+    "branch",
+    "list and manage branches",
+    "How do I list branches?"
+  ],
+  [
+    "worktree",
+    "manage linked working trees",
+    "Which command lists linked working trees?"
+  ]
+]

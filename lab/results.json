@@ -1,0 +1,690 @@
+{
+  "git": "git version 2.56.0.windows.4",
+  "node": "v24.22.3",
+  "ingestion": [
+    {
+      "documents": 7,
+      "changed": 7,
+      "indexChanged": 1,
+      "ms": 5.052
+    },
+    {
+      "documents": 7,
+      "changed": 7,
+      "indexChanged": 1,
+      "ms": 4.245
+    },
+    {
+      "documents": 6,
+      "changed": 6,
+      "indexChanged": 1,
+      "ms": 3.641
+    },
+    {
+      "documents": 20,
+      "changed": 0,
+      "indexChanged": 0,
+      "ms": 8.067
+    }
+  ],
+  "retrieval": [
+    {
+      "wiki": {
+        "correct": 19,
+        "total": 20,
+        "ms": 0.356,
+        "misses": [
+          {
+            "gold": "show",
+            "got": "log"
+          }
+        ]
+      },
+      "original": {
+        "correct": 10,
+        "total": 20,
+        "ms": 0.11,
+        "misses": [
+          {
+            "gold": "diff",
+            "got": "cat-file"
+          },
+          {
+            "gold": "log",
+            "got": "diff"
+          },
+          {
+            "gold": "show",
+            "got": "diff"
+          },
+          {
+            "gold": "blame",
+            "got": "diff"
+          },
+          {
+            "gold": "describe",
+            "got": "blame"
+          },
+          {
+            "gold": "rev-parse",
+            "got": "blame"
+          },
+          {
+            "gold": "ls-files",
+            "got": "diff"
+          },
+          {
+            "gold": "for-each-ref",
+            "got": "branch"
+          },
+          {
+            "gold": "remote",
+            "got": "branch"
+          },
+          {
+            "gold": "tag",
+            "got": "show-ref"
+          }
+        ]
+      },
+      "weightedOriginal": {
+        "correct": 11,
+        "total": 20,
+        "ms": 0.299,
+        "misses": [
+          {
+            "gold": "diff",
+            "got": "cat-file"
+          },
+          {
+            "gold": "log",
+            "got": "diff"
+          },
+          {
+            "gold": "show",
+            "got": "diff"
+          },
+          {
+            "gold": "blame",
+            "got": "diff"
+          },
+          {
+            "gold": "rev-parse",
+            "got": "ls-files"
+          },
+          {
+            "gold": "ls-files",
+            "got": "diff"
+          },
+          {
+            "gold": "for-each-ref",
+            "got": "branch"
+          },
+          {
+            "gold": "remote",
+            "got": "branch"
+          },
+          {
+            "gold": "tag",
+            "got": "show-ref"
+          }
+        ]
+      }
+    },
+    {
+      "wiki": {
+        "correct": 19,
+        "total": 20,
+        "ms": 0.15,
+        "misses": [
+          {
+            "gold": "show",
+            "got": "log"
+          }
+        ]
+      },
+      "original": {
+        "correct": 10,
+        "total": 20,
+        "ms": 0.124,
+        "misses": [
+          {
+            "gold": "diff",
+            "got": "cat-file"
+          },
+          {
+            "gold": "log",
+            "got": "diff"
+          },
+          {
+            "gold": "show",
+            "got": "diff"
+          },
+          {
+            "gold": "blame",
+            "got": "diff"
+          },
+          {
+            "gold": "describe",
+            "got": "blame"
+          },
+          {
+            "gold": "rev-parse",
+            "got": "blame"
+          },
+          {
+            "gold": "ls-files",
+            "got": "diff"
+          },
+          {
+            "gold": "for-each-ref",
+            "got": "branch"
+          },
+          {
+            "gold": "remote",
+            "got": "branch"
+          },
+          {
+            "gold": "tag",
+            "got": "show-ref"
+          }
+        ]
+      },
+      "weightedOriginal": {
+        "correct": 11,
+        "total": 20,
+        "ms": 0.112,
+        "misses": [
+          {
+            "gold": "diff",
+            "got": "cat-file"
+          },
+          {
+            "gold": "log",
+            "got": "diff"
+          },
+          {
+            "gold": "show",
+            "got": "diff"
+          },
+          {
+            "gold": "blame",
+            "got": "diff"
+          },
+          {
+            "gold": "rev-parse",
+            "got": "ls-files"
+          },
+          {
+            "gold": "ls-files",
+            "got": "diff"
+          },
+          {
+            "gold": "for-each-ref",
+            "got": "branch"
+          },
+          {
+            "gold": "remote",
+            "got": "branch"
+          },
+          {
+            "gold": "tag",
+            "got": "show-ref"
+          }
+        ]
+      }
+    },
+    {
+      "wiki": {
+        "correct": 19,
+        "total": 20,
+        "ms": 0.088,
+        "misses": [
+          {
+            "gold": "show",
+            "got": "log"
+          }
+        ]
+      },
+      "original": {
+        "correct": 10,
+        "total": 20,
+        "ms": 0.104,
+        "misses": [
+          {
+            "gold": "diff",
+            "got": "cat-file"
+          },
+          {
+            "gold": "log",
+            "got": "diff"
+          },
+          {
+            "gold": "show",
+            "got": "diff"
+          },
+          {
+            "gold": "blame",
+            "got": "diff"
+          },
+          {
+            "gold": "describe",
+            "got": "blame"
+          },
+          {
+            "gold": "rev-parse",
+            "got": "blame"
+          },
+          {
+            "gold": "ls-files",
+            "got": "diff"
+          },
+          {
+            "gold": "for-each-ref",
+            "got": "branch"
+          },
+          {
+            "gold": "remote",
+            "got": "branch"
+          },
+          {
+            "gold": "tag",
+            "got": "show-ref"
+          }
+        ]
+      },
+      "weightedOriginal": {
+        "correct": 11,
+        "total": 20,
+        "ms": 0.11,
+        "misses": [
+          {
+            "gold": "diff",
+            "got": "cat-file"
+          },
+          {
+            "gold": "log",
+            "got": "diff"
+          },
+          {
+            "gold": "show",
+            "got": "diff"
+          },
+          {
+            "gold": "blame",
+            "got": "diff"
+          },
+          {
+            "gold": "rev-parse",
+            "got": "ls-files"
+          },
+          {
+            "gold": "ls-files",
+            "got": "diff"
+          },
+          {
+            "gold": "for-each-ref",
+            "got": "branch"
+          },
+          {
+            "gold": "remote",
+            "got": "branch"
+          },
+          {
+            "gold": "tag",
+            "got": "show-ref"
+          }
+        ]
+      }
+    }
+  ],
+  "baseline": [],
+  "checks": [
+    {
+      "fault": "重复 ID",
+      "flags": [
+        "duplicate"
+      ],
+      "ms": 0.131
+    },
+    {
+      "fault": "索引漏页",
+      "flags": [
+        "unlisted"
+      ],
+      "ms": 0.417
+    },
+    {
+      "fault": "空正文",
+      "flags": [
+        "empty"
+      ],
+      "ms": 0.099
+    },
+    {
+      "fault": "缺原文指纹",
+      "flags": [
+        "no-digest"
+      ],
+      "ms": 0.07
+    },
+    {
+      "fault": "来源不存在",
+      "flags": [
+        "missing-source"
+      ],
+      "ms": 0.069
+    },
+    {
+      "fault": "原文有变",
+      "flags": [
+        "drift"
+      ],
+      "ms": 0.065
+    },
+    {
+      "fault": "失效页仍入库",
+      "flags": [
+        "inactive"
+      ],
+      "ms": 0.064
+    },
+    {
+      "fault": "索引断链",
+      "flags": [
+        "index-target"
+      ],
+      "ms": 0.117
+    },
+    {
+      "fault": "语义写反",
+      "flags": [],
+      "ms": 0.106
+    },
+    {
+      "fault": "错引但完整",
+      "flags": [],
+      "ms": 0.081
+    }
+  ],
+  "sizes": [
+    {
+      "pages": 30,
+      "correct": 10,
+      "total": 20,
+      "ms": 0.144,
+      "misses": [
+        {
+          "gold": "status",
+          "got": "archive-000"
+        },
+        {
+          "gold": "diff",
+          "got": "archive-001"
+        },
+        {
+          "gold": "log",
+          "got": "archive-002"
+        },
+        {
+          "gold": "show",
+          "got": "archive-002"
+        },
+        {
+          "gold": "blame",
+          "got": "archive-004"
+        },
+        {
+          "gold": "grep",
+          "got": "archive-005"
+        },
+        {
+          "gold": "shortlog",
+          "got": "archive-006"
+        },
+        {
+          "gold": "describe",
+          "got": "archive-007"
+        },
+        {
+          "gold": "rev-parse",
+          "got": "archive-008"
+        },
+        {
+          "gold": "ls-files",
+          "got": "archive-009"
+        }
+      ]
+    },
+    {
+      "pages": 100,
+      "correct": 0,
+      "total": 20,
+      "ms": 0.386,
+      "misses": [
+        {
+          "gold": "status",
+          "got": "archive-000"
+        },
+        {
+          "gold": "diff",
+          "got": "archive-001"
+        },
+        {
+          "gold": "log",
+          "got": "archive-002"
+        },
+        {
+          "gold": "show",
+          "got": "archive-002"
+        },
+        {
+          "gold": "blame",
+          "got": "archive-004"
+        },
+        {
+          "gold": "grep",
+          "got": "archive-005"
+        },
+        {
+          "gold": "shortlog",
+          "got": "archive-006"
+        },
+        {
+          "gold": "describe",
+          "got": "archive-007"
+        },
+        {
+          "gold": "rev-parse",
+          "got": "archive-008"
+        },
+        {
+          "gold": "ls-files",
+          "got": "archive-009"
+        },
+        {
+          "gold": "ls-tree",
+          "got": "archive-010"
+        },
+        {
+          "gold": "cat-file",
+          "got": "archive-011"
+        },
+        {
+          "gold": "merge-base",
+          "got": "archive-012"
+        },
+        {
+          "gold": "for-each-ref",
+          "got": "archive-013"
+        },
+        {
+          "gold": "show-ref",
+          "got": "archive-014"
+        },
+        {
+          "gold": "count-objects",
+          "got": "archive-015"
+        },
+        {
+          "gold": "remote",
+          "got": "archive-016"
+        },
+        {
+          "gold": "tag",
+          "got": "archive-017"
+        },
+        {
+          "gold": "branch",
+          "got": "archive-018"
+        },
+        {
+          "gold": "worktree",
+          "got": "archive-019"
+        }
+      ]
+    },
+    {
+      "pages": 210,
+      "correct": 0,
+      "total": 20,
+      "ms": 0.916,
+      "misses": [
+        {
+          "gold": "status",
+          "got": "archive-000"
+        },
+        {
+          "gold": "diff",
+          "got": "archive-001"
+        },
+        {
+          "gold": "log",
+          "got": "archive-002"
+        },
+        {
+          "gold": "show",
+          "got": "archive-002"
+        },
+        {
+          "gold": "blame",
+          "got": "archive-004"
+        },
+        {
+          "gold": "grep",
+          "got": "archive-005"
+        },
+        {
+          "gold": "shortlog",
+          "got": "archive-006"
+        },
+        {
+          "gold": "describe",
+          "got": "archive-007"
+        },
+        {
+          "gold": "rev-parse",
+          "got": "archive-008"
+        },
+        {
+          "gold": "ls-files",
+          "got": "archive-009"
+        },
+        {
+          "gold": "ls-tree",
+          "got": "archive-010"
+        },
+        {
+          "gold": "cat-file",
+          "got": "archive-011"
+        },
+        {
+          "gold": "merge-base",
+          "got": "archive-012"
+        },
+        {
+          "gold": "for-each-ref",
+          "got": "archive-013"
+        },
+        {
+          "gold": "show-ref",
+          "got": "archive-014"
+        },
+        {
+          "gold": "count-objects",
+          "got": "archive-015"
+        },
+        {
+          "gold": "remote",
+          "got": "archive-016"
+        },
+        {
+          "gold": "tag",
+          "got": "archive-017"
+        },
+        {
+          "gold": "branch",
+          "got": "archive-018"
+        },
+        {
+          "gold": "worktree",
+          "got": "archive-019"
+        }
+      ]
+    }
+  ],
+  "lag": [
+    {
+      "every": 1,
+      "rows": [
+        {
+          "day": 1,
+          "detected": 1,
+          "lag": 0
+        },
+        {
+          "day": 5,
+          "detected": 5,
+          "lag": 0
+        },
+        {
+          "day": 8,
+          "detected": 8,
+          "lag": 0
+        },
+        {
+          "day": 12,
+          "detected": 12,
+          "lag": 0
+        }
+      ],
+      "mean": 0
+    },
+    {
+      "every": 7,
+      "rows": [
+        {
+          "day": 1,
+          "detected": 7,
+          "lag": 6
+        },
+        {
+          "day": 5,
+          "detected": 7,
+          "lag": 2
+        },
+        {
+          "day": 8,
+          "detected": 14,
+          "lag": 6
+        },
+        {
+          "day": 12,
+          "detected": 14,
+          "lag": 2
+        }
+      ],
+      "mean": 4
+    }
+  ]
+}
