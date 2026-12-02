@@ -1,0 +1,271 @@
+{
+  "development": "Status vocabulary was designed from the nominal case; remaining cases are synthetic regression variations, not an independent blind holdout.",
+  "cases": [
+    [
+      "nominal",
+      {
+        "primary": [
+          [
+            "ok",
+            "12"
+          ]
+        ],
+        "archive": [
+          [
+            "missing",
+            null
+          ]
+        ],
+        "history": [
+          [
+            "missing",
+            null
+          ]
+        ]
+      },
+      3,
+      [
+        "ok",
+        "12"
+      ]
+    ],
+    [
+      "moved",
+      {
+        "primary": [
+          [
+            "moved",
+            "archive"
+          ]
+        ],
+        "archive": [
+          [
+            "ok",
+            "21"
+          ]
+        ]
+      },
+      3,
+      [
+        "ok",
+        "21"
+      ]
+    ],
+    [
+      "once-timeout",
+      {
+        "primary": [
+          [
+            "temporary",
+            null
+          ],
+          [
+            "ok",
+            "33"
+          ]
+        ]
+      },
+      3,
+      [
+        "ok",
+        "33"
+      ]
+    ],
+    [
+      "persistent-timeout",
+      {
+        "primary": [
+          [
+            "temporary",
+            null
+          ],
+          [
+            "temporary",
+            null
+          ]
+        ]
+      },
+      3,
+      [
+        "temporary",
+        null
+      ]
+    ],
+    [
+      "empty",
+      {
+        "primary": [
+          [
+            "missing",
+            null
+          ]
+        ]
+      },
+      3,
+      [
+        "missing",
+        null
+      ]
+    ],
+    [
+      "conflicting",
+      {
+        "primary": [
+          [
+            "conflict",
+            null
+          ]
+        ]
+      },
+      3,
+      [
+        "conflict",
+        null
+      ]
+    ],
+    [
+      "scope-stop",
+      {
+        "primary": [
+          [
+            "deny",
+            null
+          ]
+        ],
+        "archive": [
+          [
+            "ok",
+            "not-authorized"
+          ]
+        ]
+      },
+      3,
+      [
+        "deny",
+        null
+      ]
+    ],
+    [
+      "path-cycle",
+      {
+        "primary": [
+          [
+            "moved",
+            "archive"
+          ]
+        ],
+        "archive": [
+          [
+            "moved",
+            "primary"
+          ]
+        ]
+      },
+      3,
+      [
+        "cycle",
+        null
+      ]
+    ],
+    [
+      "limit",
+      {
+        "primary": [
+          [
+            "moved",
+            "archive"
+          ]
+        ],
+        "archive": [
+          [
+            "moved",
+            "history"
+          ]
+        ],
+        "history": [
+          [
+            "ok",
+            "45"
+          ]
+        ]
+      },
+      2,
+      [
+        "budget",
+        null
+      ]
+    ],
+    [
+      "alternate-valid-path",
+      {
+        "primary": [
+          [
+            "moved",
+            "history"
+          ]
+        ],
+        "history": [
+          [
+            "ok",
+            "54"
+          ]
+        ]
+      },
+      3,
+      [
+        "ok",
+        "54"
+      ]
+    ],
+    [
+      "ordinary-multihop",
+      {
+        "primary": [
+          [
+            "moved",
+            "archive"
+          ]
+        ],
+        "archive": [
+          [
+            "moved",
+            "history"
+          ]
+        ],
+        "history": [
+          [
+            "ok",
+            "61"
+          ]
+        ]
+      },
+      3,
+      [
+        "ok",
+        "61"
+      ]
+    ],
+    [
+      "unknown-target",
+      {
+        "primary": [
+          [
+            "moved",
+            "external"
+          ]
+        ],
+        "external": [
+          [
+            "ok",
+            "not-allowed"
+          ]
+        ]
+      },
+      3,
+      [
+        "invalid_target",
+        null
+      ]
+    ]
+  ]
+}

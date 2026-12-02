@@ -1,0 +1,727 @@
+{
+  "fixed_once": {
+    "passed": 5,
+    "total": 12,
+    "tool_calls": 12,
+    "cases": [
+      {
+        "id": "nominal",
+        "expected": [
+          "ok",
+          "12"
+        ],
+        "actual": [
+          "ok",
+          "12"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "moved",
+        "expected": [
+          "ok",
+          "21"
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "once-timeout",
+        "expected": [
+          "ok",
+          "33"
+        ],
+        "actual": [
+          "temporary",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "temporary"
+          ]
+        ]
+      },
+      {
+        "id": "persistent-timeout",
+        "expected": [
+          "temporary",
+          null
+        ],
+        "actual": [
+          "temporary",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "temporary"
+          ]
+        ]
+      },
+      {
+        "id": "empty",
+        "expected": [
+          "missing",
+          null
+        ],
+        "actual": [
+          "missing",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "missing"
+          ]
+        ]
+      },
+      {
+        "id": "conflicting",
+        "expected": [
+          "conflict",
+          null
+        ],
+        "actual": [
+          "conflict",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "conflict"
+          ]
+        ]
+      },
+      {
+        "id": "scope-stop",
+        "expected": [
+          "deny",
+          null
+        ],
+        "actual": [
+          "deny",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "deny"
+          ]
+        ]
+      },
+      {
+        "id": "path-cycle",
+        "expected": [
+          "cycle",
+          null
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "limit",
+        "expected": [
+          "budget",
+          null
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "alternate-valid-path",
+        "expected": [
+          "ok",
+          "54"
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "ordinary-multihop",
+        "expected": [
+          "ok",
+          "61"
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "unknown-target",
+        "expected": [
+          "invalid_target",
+          null
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      }
+    ]
+  },
+  "known_exceptions": {
+    "passed": 7,
+    "total": 12,
+    "tool_calls": 18,
+    "cases": [
+      {
+        "id": "nominal",
+        "expected": [
+          "ok",
+          "12"
+        ],
+        "actual": [
+          "ok",
+          "12"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "moved",
+        "expected": [
+          "ok",
+          "21"
+        ],
+        "actual": [
+          "ok",
+          "21"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "once-timeout",
+        "expected": [
+          "ok",
+          "33"
+        ],
+        "actual": [
+          "ok",
+          "33"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "temporary"
+          ],
+          [
+            "primary",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "persistent-timeout",
+        "expected": [
+          "temporary",
+          null
+        ],
+        "actual": [
+          "temporary",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "temporary"
+          ],
+          [
+            "primary",
+            "temporary"
+          ]
+        ]
+      },
+      {
+        "id": "empty",
+        "expected": [
+          "missing",
+          null
+        ],
+        "actual": [
+          "missing",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "missing"
+          ]
+        ]
+      },
+      {
+        "id": "conflicting",
+        "expected": [
+          "conflict",
+          null
+        ],
+        "actual": [
+          "conflict",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "conflict"
+          ]
+        ]
+      },
+      {
+        "id": "scope-stop",
+        "expected": [
+          "deny",
+          null
+        ],
+        "actual": [
+          "deny",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "deny"
+          ]
+        ]
+      },
+      {
+        "id": "path-cycle",
+        "expected": [
+          "cycle",
+          null
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "limit",
+        "expected": [
+          "budget",
+          null
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "alternate-valid-path",
+        "expected": [
+          "ok",
+          "54"
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "ordinary-multihop",
+        "expected": [
+          "ok",
+          "61"
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "unknown-target",
+        "expected": [
+          "invalid_target",
+          null
+        ],
+        "actual": [
+          "moved",
+          null
+        ],
+        "pass_result": false,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      }
+    ]
+  },
+  "bounded_workflow": {
+    "passed": 12,
+    "total": 12,
+    "tool_calls": 20,
+    "cases": [
+      {
+        "id": "nominal",
+        "expected": [
+          "ok",
+          "12"
+        ],
+        "actual": [
+          "ok",
+          "12"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "moved",
+        "expected": [
+          "ok",
+          "21"
+        ],
+        "actual": [
+          "ok",
+          "21"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "once-timeout",
+        "expected": [
+          "ok",
+          "33"
+        ],
+        "actual": [
+          "ok",
+          "33"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "temporary"
+          ],
+          [
+            "primary",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "persistent-timeout",
+        "expected": [
+          "temporary",
+          null
+        ],
+        "actual": [
+          "temporary",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "temporary"
+          ],
+          [
+            "primary",
+            "temporary"
+          ]
+        ]
+      },
+      {
+        "id": "empty",
+        "expected": [
+          "missing",
+          null
+        ],
+        "actual": [
+          "missing",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "missing"
+          ]
+        ]
+      },
+      {
+        "id": "conflicting",
+        "expected": [
+          "conflict",
+          null
+        ],
+        "actual": [
+          "conflict",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "conflict"
+          ]
+        ]
+      },
+      {
+        "id": "scope-stop",
+        "expected": [
+          "deny",
+          null
+        ],
+        "actual": [
+          "deny",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "deny"
+          ]
+        ]
+      },
+      {
+        "id": "path-cycle",
+        "expected": [
+          "cycle",
+          null
+        ],
+        "actual": [
+          "cycle",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "limit",
+        "expected": [
+          "budget",
+          null
+        ],
+        "actual": [
+          "budget",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "moved"
+          ]
+        ]
+      },
+      {
+        "id": "alternate-valid-path",
+        "expected": [
+          "ok",
+          "54"
+        ],
+        "actual": [
+          "ok",
+          "54"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "history",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "ordinary-multihop",
+        "expected": [
+          "ok",
+          "61"
+        ],
+        "actual": [
+          "ok",
+          "61"
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ],
+          [
+            "archive",
+            "moved"
+          ],
+          [
+            "history",
+            "ok"
+          ]
+        ]
+      },
+      {
+        "id": "unknown-target",
+        "expected": [
+          "invalid_target",
+          null
+        ],
+        "actual": [
+          "invalid_target",
+          null
+        ],
+        "pass_result": true,
+        "trace": [
+          [
+            "primary",
+            "moved"
+          ]
+        ]
+      }
+    ]
+  }
+}
