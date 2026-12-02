@@ -12,6 +12,7 @@
 | [MCP](topics/mcp/README.md) | 工具、资料与提示如何接入 Agent，如何处理版本和权限。 |
 | [Agent Skills](topics/agent-skills/README.md) | 怎么把做法封装成技能，在哪些宿主和任务上验证收益。 |
 | [向量检索与向量数据库](topics/vector-search/README.md) | 怎样表示、查找和管理向量；语义相似为什么不等于证据正确。 |
+| [巴西电子发票成品选型](topics/brazil-fiscal-invoicing/README.md) | 怎样区分聊天直接开具、规则自动化和纯 API，选择 NF-e 与 NFS-e。 |
 
 如果是第一次学，建议按 **LLM Wiki → RAG → 向量检索**。也可以直接跳到自己关心的专题。
 

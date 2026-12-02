@@ -18,3 +18,5 @@
 
 - [MCP 版本、能力与结果决策回归](mcp/README.md)
 - [Agent Skills 发现、依赖与停机沙盒](agent-skills/README.md)
+
+- [巴西现成开票：合成案例文档对照](brazil-fiscal-invoicing-cases.md)：公开产品证据对照，非实发。
