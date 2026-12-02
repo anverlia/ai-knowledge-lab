@@ -1,0 +1,34 @@
+{
+  "wiki_effective_date": [
+    [
+      "stable",
+      "36h"
+    ],
+    [
+      "updated",
+      "60h"
+    ]
+  ],
+  "rag_unbound_and_bound": [
+    9,
+    41
+  ],
+  "agent_value": [
+    "deny",
+    null
+  ],
+  "agent_actual_calls": [
+    [
+      "primary",
+      "moved"
+    ],
+    [
+      "history",
+      "temporary"
+    ],
+    [
+      "history",
+      "deny"
+    ]
+  ]
+}
