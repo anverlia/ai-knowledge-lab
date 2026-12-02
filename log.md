@@ -55,3 +55,7 @@ LLM Wiki 首轮的 L1 真人复述待验，L2 已有沙盒复跑记录，仍需�
 ## 2026-12-02 · MCP 与 Agent Skills 分立
 
 从最新 AI 学习 SOP 出发补两个新主题：[MCP](topics/mcp/README.md)侧重连接协议与版本，[Agent Skills](topics/agent-skills/README.md)侧重做事方法与宿主差异。保留原始规范、基线、离线脚本和限制。跨会话结果另见两专题补记，不外推为商业部署验证。
+
+## 2026-12-02 · 巴西电子发票成品选型
+
+[独立专题](topics/brazil-fiscal-invoicing/README.md)区分聊天确认后正式提交、无需逐票确认的规则自动化和纯 API 或草稿。以葡文一手资料和[纸面案例](lab/brazil-fiscal-invoicing-cases.md)比对；未实发、未做独立闭卷和跨会话。结论不混入公司业务库。
