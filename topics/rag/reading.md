@@ -4,7 +4,7 @@
 
 以“最新的培训取消条款是否也适用于周末班”为例。入库时，把制度原件、修订号、权限与生效日期挂在片段上。切分时让“适用对象、一般规则、例外”尽量一起出现。分别建立词项索引和语义向量。查询时限定提问者可见的生效版本，找出候选，必要时重排；把真正送进模型的原文片段和引用编号一起保留。回答要指出哪句支持“周末班”，资料没有说明时应说证据不足。这里的培训制度是教学设例。
 
-双编码器分别计算问题向量和片段向量，片段向量可以预先保存。若两边都做 L2 归一化，点积等于余弦相似度；向量维数相同仍可能来自完全不同的表示空间。交叉编码器将问题和某个候选放在一起评分，因此通常只处理少数候选。向量的每个坐标一般没有固定业务含义。把 384 维改成其他维度、改前缀、切片或池化都可能改变结果，应记录完整构建版本。[DPR](https://arxiv.org/abs/2004.04906) · [FAISS 距离说明](https://github.com/facebookresearch/faiss/wiki/MetricType-and-distances) · [重排论文](https://arxiv.org/abs/1901.04085)
+检索器可以是词项查询，也可以用向量或混合方式。向量的表示、距离和构建版本另见[向量表示](../vector-search/embeddings.md)；关键词、融合和重排的详细选型另见[向量专题的检索对照](../vector-search/retrieval.md)。
 
 ## 原典精读
 
@@ -31,7 +31,7 @@
 |[Anthropic 工程报告，B](https://www.anthropic.com/engineering/contextual-retrieval)|为片段补充文档上下文，同时用于词项与向量检索，并评估重排。|提供了有意义的实验变量。厂商数据未用作安维的收益预测。|
 |[Taktile 工程实录，B](https://taktile.com/blog/llm-wiki-agent-memory)|在共享来源持续变化的背景下，查询时复核旧知识页的来源。|即使检索相关，企业原件仍可能已经换版。|
 
-模型卡是模型身份和输入约定的一手来源，其效果需另测。本轮英文向量使用掩码均值池化与归一化；多语 E5 使用推荐的问题和段落前缀。[英文编码器](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) · [多语 E5](https://huggingface.co/intfloat/multilingual-e5-small)
+本轮向量模型及输入约定见[向量专题的来源登记](../vector-search/sources.md)。
 
 ## 五个选择场景
 
