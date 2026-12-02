@@ -4,8 +4,8 @@
 
 | 问题 | 入口 |
 | --- | --- |
-| 怎么让 Dot 等 AI 学习和深研？ | [AI 学习与深度研究 SOP（必读）](ai-learning-sop.md) |
-| 我自己怎么学习陌生主题、软件或项目？ | [人类学习 SOP](learning-sop.md) |
+| 怎么让 Dot 等 AI 学习和深研？ | [AI 学习与深度研究 SOP（必读）](ai-learning-sop.md) · [中英文论文证据表](ai-learning-evidence.md) |
+| 我自己怎么学习陌生主题、软件或项目？ | [人类学习方法（参考）](learning-sop.md) |
 | 如何搭建并长期维护一份 LLM Wiki？ | [LLM Wiki 专题](topics/llm-wiki/README.md) · [原典笔记](topics/llm-wiki/reading.md) |
 | 为什么引用没坏，答案却还是错的？ | [LLM Wiki：来源与事实](topics/llm-wiki/cards/evidence.md) |
 | 旧资料换版后，知识页什么时候要复核？ | [LLM Wiki：资料更新](topics/llm-wiki/cards/freshness.md) |

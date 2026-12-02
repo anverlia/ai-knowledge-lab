@@ -1,6 +1,6 @@
 # Anverlia AI 学习知识库
 
-**开始新主题前：让 AI 学，先读 [AI 学习与深度研究 SOP（必读）](ai-learning-sop.md)；自己学，读[人类学习 SOP](learning-sop.md)。**
+**本库第一入口：[AI 学习与深度研究 SOP（必读）](ai-learning-sop.md)。** 想看依据，打开[中英文论文证据表](ai-learning-evidence.md)。[人类学习方法](learning-sop.md)仅作参考。
 
 把每个主题当成一门独立的课。首次进入时，从下面选一个专题；不需要按仓库文件名到处找。
 
