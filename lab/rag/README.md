@@ -30,3 +30,7 @@ python check.py run-1 results
 **数据与模型来源。** 公开问答来自 Rajpurkar 等维护的 SQuAD 2.0 dev，原数据采用 CC BY-SA 4.0，段落源自相应英文 Wikipedia 文章；用题目 ID、标题、从零开始的段落号可回查。原始数据没有重新打包。自造 12 条葡语规则与反事实不含公司资料。[SQuAD 下载与授权](https://rajpurkar.github.io/SQuAD-explorer/) · [SQuAD 2.0 论文](https://arxiv.org/abs/1806.03822)
 
 英文向量使用 all-MiniLM-L6-v2；多语使用 multilingual-e5-small；抽取使用 distilbert-base-cased-distilled-squad；生成使用 FLAN-T5-small；重排使用 ms-marco-MiniLM-L6-v2。具体转换仓库、固定修订和文件记录在 [prepare.py](prepare.py)。这几个模型的训练语料与公开题可能重叠，因此这里只报告在这组材料上的系统行为。[英文向量](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) · [多语向量](https://huggingface.co/intfloat/multilingual-e5-small) · [抽取](https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad) · [生成](https://huggingface.co/google/flan-t5-small) · [重排](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2)
+
+## 2026-12-02 合成诊断
+
+下面是独立小实验，不依赖上面的模型或数据缓存。用 Python 3 标准库运行 `python relearn-diagnostic.py`，可和[存档输出](relearn-result.json)逐项比较；[固定题集](relearn-fixture.json)和[重学文档](../../topics/rag/relearn.md)说明这些题的口径和限制。

@@ -7,4 +7,7 @@
 | LLM Wiki：摄入、查询、体检、更新 | [实验报告](../topics/llm-wiki/experiment.md) | [脚本](run.mjs) · [题集](cases.json) · [测量结果](results.json) |
 | RAG：检索、重排、生成与拒答；同批实验也观察向量系统 | [RAG 实验报告](../topics/rag/experiment.md) · [向量证据入口](../topics/vector-search/sources.md) | [复跑说明](rag/README.md) · [设计](rag/protocol.md) · [原始摘要](rag/results/summary.json) |
 
-两组实验均是本地研究记录，不是安维线上业务的效果报告。更换模型、语料或环境时，另记版本，不覆盖旧结果。
+| LLM Wiki：版本、冲突与来源回归 | [重学记录](../topics/llm-wiki/relearn.md) | [实验协议](wiki-relearn/protocol.md) · [运行结果](wiki-relearn/results.json) |
+| RAG：筛选时机、上下文和拒答诊断 | [重学记录](../topics/rag/relearn.md) | [复跑说明](rag/README.md#2026-12-02-合成诊断) · [运行结果](rag/relearn-result.json) |
+
+上述实验均是本地研究记录，不是安维线上业务的效果报告。更换模型、语料或环境时，另记版本，不覆盖旧结果。
