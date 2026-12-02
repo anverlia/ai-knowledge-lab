@@ -8,6 +8,7 @@
 | --- | --- |
 | [LLM Wiki](topics/llm-wiki/README.md) | 怎样把原始资料积累成可查询、可纠错、可复用的知识库。 |
 | [RAG：检索增强生成](topics/rag/README.md) | 怎样把检索到的证据交给模型，并判断答案是否可靠。 |
+| [AI Agent](topics/ai-agent/README.md) | 什么时候需要模型根据工具反馈选下一步，如何设置边界和验收。 |
 | [向量检索与向量数据库](topics/vector-search/README.md) | 怎样表示、查找和管理向量；语义相似为什么不等于证据正确。 |
 
 如果是第一次学，建议按 **LLM Wiki → RAG → 向量检索**。也可以直接跳到自己关心的专题。

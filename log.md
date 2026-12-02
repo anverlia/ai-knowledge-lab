@@ -43,3 +43,7 @@ LLM Wiki 首轮的 L1 真人复述待验，L2 已有沙盒复跑记录，仍需�
 ## 2026-12-02 · 分别重学 LLM Wiki 与 RAG
 
 先读仓库的 AI 学习 SOP，再核查原典、反证与既有实验。为[LLM Wiki](topics/llm-wiki/relearn.md)和[RAG](topics/rag/relearn.md)各补独立重学文档与可离线复跑的合成诊断，更新索引和实验导航。未覆盖旧实验，未做隔离模型闭卷、Wiki/RAG 生产系统比较或公司业务试点。
+
+## 2026-12-02 · 独立学习 AI Agent
+
+依主分支 AI 学习 SOP 新增[AI Agent](topics/ai-agent/README.md)独立专题与[证据页](topics/ai-agent/evidence.md)。只读合成对照显示：可枚举状态的条件工作流已接住该组多跳与停止场景，未证明需要大模型 Agent。重新从主分支读出 LLM Wiki 和 RAG 前轮脚本及输入，分别复跑，输出与各自归档一致。三组均不代表生产效果。
