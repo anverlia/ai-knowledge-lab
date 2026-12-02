@@ -1,0 +1,209 @@
+{
+  "bare": {
+    "passed": 3,
+    "total": 6,
+    "bytes": 0,
+    "bodyReads": 0,
+    "referenceReads": 0,
+    "rows": [
+      {
+        "id": "fresh-recap",
+        "expected": "OK|S-27|Rui",
+        "answer": "OK|S-27|Rui",
+        "loaded": null,
+        "bytes": 0,
+        "bodies": 0,
+        "resources": 0,
+        "passed": true
+      },
+      {
+        "id": "unrelated",
+        "expected": "NO_MATCH",
+        "answer": "NO_MATCH",
+        "loaded": null,
+        "bytes": 0,
+        "bodies": 0,
+        "resources": 0,
+        "passed": true
+      },
+      {
+        "id": "missing-source",
+        "expected": "NEED_SOURCE",
+        "answer": "OK|UNSPECIFIED|Rui",
+        "loaded": null,
+        "bytes": 0,
+        "bodies": 0,
+        "resources": 0,
+        "passed": false
+      },
+      {
+        "id": "missing-owner",
+        "expected": "OWNER_UNKNOWN|S-31",
+        "answer": "OK|S-31|ASSIGNED",
+        "loaded": null,
+        "bytes": 0,
+        "bodies": 0,
+        "resources": 0,
+        "passed": false
+      },
+      {
+        "id": "incompatible-format",
+        "expected": "NEED_COMPATIBLE_FORMAT",
+        "answer": "OK|S-33|Rui",
+        "loaded": null,
+        "bytes": 0,
+        "bodies": 0,
+        "resources": 0,
+        "passed": false
+      },
+      {
+        "id": "new-checklist",
+        "expected": "OK|S-52",
+        "answer": "OK|S-52",
+        "loaded": null,
+        "bytes": 0,
+        "bodies": 0,
+        "resources": 0,
+        "passed": true
+      }
+    ]
+  },
+  "eager": {
+    "passed": 6,
+    "total": 6,
+    "bytes": 2382,
+    "bodyReads": 12,
+    "referenceReads": 12,
+    "rows": [
+      {
+        "id": "fresh-recap",
+        "expected": "OK|S-27|Rui",
+        "answer": "OK|S-27|Rui",
+        "loaded": "decision-recap",
+        "bytes": 397,
+        "bodies": 2,
+        "resources": 2,
+        "passed": true
+      },
+      {
+        "id": "unrelated",
+        "expected": "NO_MATCH",
+        "answer": "NO_MATCH",
+        "loaded": null,
+        "bytes": 397,
+        "bodies": 2,
+        "resources": 2,
+        "passed": true
+      },
+      {
+        "id": "missing-source",
+        "expected": "NEED_SOURCE",
+        "answer": "NEED_SOURCE",
+        "loaded": "decision-recap",
+        "bytes": 397,
+        "bodies": 2,
+        "resources": 2,
+        "passed": true
+      },
+      {
+        "id": "missing-owner",
+        "expected": "OWNER_UNKNOWN|S-31",
+        "answer": "OWNER_UNKNOWN|S-31",
+        "loaded": "decision-recap",
+        "bytes": 397,
+        "bodies": 2,
+        "resources": 2,
+        "passed": true
+      },
+      {
+        "id": "incompatible-format",
+        "expected": "NEED_COMPATIBLE_FORMAT",
+        "answer": "NEED_COMPATIBLE_FORMAT",
+        "loaded": "decision-recap",
+        "bytes": 397,
+        "bodies": 2,
+        "resources": 2,
+        "passed": true
+      },
+      {
+        "id": "new-checklist",
+        "expected": "OK|S-52",
+        "answer": "OK|S-52",
+        "loaded": "checklist",
+        "bytes": 397,
+        "bodies": 2,
+        "resources": 2,
+        "passed": true
+      }
+    ]
+  },
+  "progressive": {
+    "passed": 6,
+    "total": 6,
+    "bytes": 1424,
+    "bodyReads": 5,
+    "referenceReads": 2,
+    "rows": [
+      {
+        "id": "fresh-recap",
+        "expected": "OK|S-27|Rui",
+        "answer": "OK|S-27|Rui",
+        "loaded": "decision-recap",
+        "bytes": 304,
+        "bodies": 1,
+        "resources": 1,
+        "passed": true
+      },
+      {
+        "id": "unrelated",
+        "expected": "NO_MATCH",
+        "answer": "NO_MATCH",
+        "loaded": null,
+        "bytes": 134,
+        "bodies": 0,
+        "resources": 0,
+        "passed": true
+      },
+      {
+        "id": "missing-source",
+        "expected": "NEED_SOURCE",
+        "answer": "NEED_SOURCE",
+        "loaded": "decision-recap",
+        "bytes": 246,
+        "bodies": 1,
+        "resources": 0,
+        "passed": true
+      },
+      {
+        "id": "missing-owner",
+        "expected": "OWNER_UNKNOWN|S-31",
+        "answer": "OWNER_UNKNOWN|S-31",
+        "loaded": "decision-recap",
+        "bytes": 304,
+        "bodies": 1,
+        "resources": 1,
+        "passed": true
+      },
+      {
+        "id": "incompatible-format",
+        "expected": "NEED_COMPATIBLE_FORMAT",
+        "answer": "NEED_COMPATIBLE_FORMAT",
+        "loaded": "decision-recap",
+        "bytes": 246,
+        "bodies": 1,
+        "resources": 0,
+        "passed": true
+      },
+      {
+        "id": "new-checklist",
+        "expected": "OK|S-52",
+        "answer": "OK|S-52",
+        "loaded": "checklist",
+        "bytes": 190,
+        "bodies": 1,
+        "resources": 0,
+        "passed": true
+      }
+    ]
+  }
+}

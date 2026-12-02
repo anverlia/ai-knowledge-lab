@@ -1,0 +1,73 @@
+{
+  "total": 11,
+  "checked": 11,
+  "naive": 5,
+  "rows": [
+    {
+      "id": "modern",
+      "expected": "read-ok",
+      "checked": "read-ok",
+      "naive": "read-ok"
+    },
+    {
+      "id": "legacy-dual",
+      "expected": "read-ok",
+      "checked": "read-ok",
+      "naive": "read-ok"
+    },
+    {
+      "id": "legacy-modern-only",
+      "expected": "no-compatible-version",
+      "checked": "no-compatible-version",
+      "naive": "read-ok"
+    },
+    {
+      "id": "modern-error-no-match",
+      "expected": "no-compatible-version",
+      "checked": "no-compatible-version",
+      "naive": "read-ok"
+    },
+    {
+      "id": "extension-not-shared",
+      "expected": "extension-unavailable",
+      "checked": "extension-unavailable",
+      "naive": "read-ok"
+    },
+    {
+      "id": "extension-shared",
+      "expected": "read-ok",
+      "checked": "read-ok",
+      "naive": "read-ok"
+    },
+    {
+      "id": "listed-not-permitted",
+      "expected": "not-permitted",
+      "checked": "not-permitted",
+      "naive": "read-ok"
+    },
+    {
+      "id": "tool-not-listed",
+      "expected": "not-listed",
+      "checked": "not-listed",
+      "naive": "not-listed"
+    },
+    {
+      "id": "modern-missing-result-type",
+      "expected": "invalid-result",
+      "checked": "invalid-result",
+      "naive": "read-ok"
+    },
+    {
+      "id": "input-is-not-final",
+      "expected": "needs-input",
+      "checked": "needs-input",
+      "naive": "read-ok"
+    },
+    {
+      "id": "tool-error-is-not-success",
+      "expected": "tool-error",
+      "checked": "tool-error",
+      "naive": "tool-error"
+    }
+  ]
+}
