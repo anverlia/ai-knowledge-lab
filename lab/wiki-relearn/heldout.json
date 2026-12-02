@@ -1,0 +1,14 @@
+[
+ ["stable", "p1", "BR", "2026-07-10", "stable", "24 h"],
+ ["new_version", "p2", "BR", "2026-07-10", "updated", "12 h"],
+ ["historical_query", "p2", "BR", "2026-05-10", "historical", "48 h"],
+ ["future_announced", "p3", "BR", "2026-07-10", "stable", "7 days"],
+ ["same_rank_conflict", "p4", "BR", "2026-07-10", "conflict", null],
+ ["broken_link", "p5", "BR", "2026-07-10", "missing-source", null],
+ ["link_valid_claim_wrong", "p6", "BR", "2026-07-10", "unsupported-claim", null],
+ ["scope_wrong", "p7", "BR", "2026-07-10", "wrong-scope", null],
+ ["no_page", "p8", "BR", "2026-07-10", "no-evidence", null],
+ ["noncontrolling_memo", "p9", "BR", "2026-07-10", "stable", "enabled"],
+ ["bad_fragment", "p10", "BR", "2026-07-10", "missing-source", null],
+ ["same_target_changed", "p11", "BR", "2026-07-10", "updated", "four"]
+]

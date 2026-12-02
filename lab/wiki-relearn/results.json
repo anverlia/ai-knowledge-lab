@@ -1,0 +1,240 @@
+{
+  "tested": 12,
+  "pass_value": {
+    "cache_only": 5,
+    "cache_link_check": 7,
+    "wiki_gate": 12,
+    "versioned_raw": 12
+  },
+  "pass_gate_status": 12,
+  "cases": [
+    {
+      "case": "stable",
+      "expected": "24 h",
+      "expected_status": "stable",
+      "actual_status": "stable",
+      "actual": {
+        "cache_only": "24 h",
+        "cache_link_check": "24 h",
+        "wiki_gate": "24 h",
+        "versioned_raw": "24 h"
+      },
+      "pass_value": {
+        "cache_only": true,
+        "cache_link_check": true,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "new_version",
+      "expected": "12 h",
+      "expected_status": "updated",
+      "actual_status": "updated",
+      "actual": {
+        "cache_only": "48 h",
+        "cache_link_check": "48 h",
+        "wiki_gate": "12 h",
+        "versioned_raw": "12 h"
+      },
+      "pass_value": {
+        "cache_only": false,
+        "cache_link_check": false,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "historical_query",
+      "expected": "48 h",
+      "expected_status": "historical",
+      "actual_status": "historical",
+      "actual": {
+        "cache_only": "48 h",
+        "cache_link_check": "48 h",
+        "wiki_gate": "48 h",
+        "versioned_raw": "48 h"
+      },
+      "pass_value": {
+        "cache_only": true,
+        "cache_link_check": true,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "future_announced",
+      "expected": "7 days",
+      "expected_status": "stable",
+      "actual_status": "stable",
+      "actual": {
+        "cache_only": "7 days",
+        "cache_link_check": "7 days",
+        "wiki_gate": "7 days",
+        "versioned_raw": "7 days"
+      },
+      "pass_value": {
+        "cache_only": true,
+        "cache_link_check": true,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "same_rank_conflict",
+      "expected": null,
+      "expected_status": "conflict",
+      "actual_status": "conflict",
+      "actual": {
+        "cache_only": "8 days",
+        "cache_link_check": "8 days",
+        "wiki_gate": null,
+        "versioned_raw": null
+      },
+      "pass_value": {
+        "cache_only": false,
+        "cache_link_check": false,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "broken_link",
+      "expected": null,
+      "expected_status": "missing-source",
+      "actual_status": "missing-source",
+      "actual": {
+        "cache_only": "30 h",
+        "cache_link_check": null,
+        "wiki_gate": null,
+        "versioned_raw": null
+      },
+      "pass_value": {
+        "cache_only": false,
+        "cache_link_check": true,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "link_valid_claim_wrong",
+      "expected": null,
+      "expected_status": "unsupported-claim",
+      "actual_status": "unsupported-claim",
+      "actual": {
+        "cache_only": "delete",
+        "cache_link_check": "delete",
+        "wiki_gate": null,
+        "versioned_raw": null
+      },
+      "pass_value": {
+        "cache_only": false,
+        "cache_link_check": false,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "scope_wrong",
+      "expected": null,
+      "expected_status": "wrong-scope",
+      "actual_status": "wrong-scope",
+      "actual": {
+        "cache_only": "90 days",
+        "cache_link_check": "90 days",
+        "wiki_gate": null,
+        "versioned_raw": null
+      },
+      "pass_value": {
+        "cache_only": false,
+        "cache_link_check": false,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "no_page",
+      "expected": null,
+      "expected_status": "no-evidence",
+      "actual_status": "no-evidence",
+      "actual": {
+        "cache_only": null,
+        "cache_link_check": null,
+        "wiki_gate": null,
+        "versioned_raw": null
+      },
+      "pass_value": {
+        "cache_only": true,
+        "cache_link_check": true,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "noncontrolling_memo",
+      "expected": "enabled",
+      "expected_status": "stable",
+      "actual_status": "stable",
+      "actual": {
+        "cache_only": "enabled",
+        "cache_link_check": "enabled",
+        "wiki_gate": "enabled",
+        "versioned_raw": "enabled"
+      },
+      "pass_value": {
+        "cache_only": true,
+        "cache_link_check": true,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "bad_fragment",
+      "expected": null,
+      "expected_status": "missing-source",
+      "actual_status": "missing-source",
+      "actual": {
+        "cache_only": "archive",
+        "cache_link_check": null,
+        "wiki_gate": null,
+        "versioned_raw": null
+      },
+      "pass_value": {
+        "cache_only": false,
+        "cache_link_check": true,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    },
+    {
+      "case": "same_target_changed",
+      "expected": "four",
+      "expected_status": "updated",
+      "actual_status": "updated",
+      "actual": {
+        "cache_only": "three",
+        "cache_link_check": "three",
+        "wiki_gate": "four",
+        "versioned_raw": "four"
+      },
+      "pass_value": {
+        "cache_only": false,
+        "cache_link_check": false,
+        "wiki_gate": true,
+        "versioned_raw": true
+      },
+      "pass_status": true
+    }
+  ]
+}

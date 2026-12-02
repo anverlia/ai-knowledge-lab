@@ -1,0 +1,27 @@
+{
+  "documents": [
+    {"id":"P41-v1","code":"P-41","scope":"A","from":"2026-01-01","until":"2026-05-01","text":"Prazo cancelamento prazo cancelamento P-41: turma manhã = 6 h; turma noite = 10 h."},
+    {"id":"P41-v2","code":"P-41","scope":"A","from":"2026-05-01","text":"Política P-41 para cancelamento: turma manhã = 18 h; turma noite = 30 h."},
+    {"id":"P41-v3","code":"P-41","scope":"A","from":"2027-01-01","text":"Prazo cancelamento oficial novo tabela P-41: turma manhã = 50 h; turma noite = 80 h."},
+    {"id":"P41-other","code":"P-41","scope":"B","from":"2026-05-01","text":"Prazo cancelamento oficial tabela P-41: turma manhã = 90 h; turma noite = 95 h."},
+    {"id":"K25-v2","code":"K-25","scope":"A","from":"2026-01-01","text":"Reserva K-25: sala pequena = 6 h; sala grande = 48 h."},
+    {"id":"V09-v2","code":"V-09","scope":"A","from":"2026-01-01","text":"Retirada V-09: balcão sul = 3 h; balcão norte = 8 h."},
+    {"id":"J90-v2","code":"J-90","scope":"A","from":"2026-01-01","text":"Prazo reserva J-90: sala pequena = 12 h."},
+    {"id":"J90-v2-b","code":"J-90","scope":"A","from":"2026-01-01","text":"Prazo reserva J-90: sala pequena = 16 h."},
+    {"id":"S55-v1","code":"S-55","scope":"A","from":"2026-01-01","text":"Reembolso S-55: boleto = 72 h."},
+    {"id":"S55-revoked","code":"S-55","scope":"A","from":"2026-01-01","revoked":true,"text":"Reembolso especial S-55: cartão = 20 h."},
+    {"id":"A11-v2","code":"A-11","scope":"A","from":"2026-01-01","text":"Frete A-11: entrega expressa = 11 h."},
+    {"id":"T78-other","code":"T-78","scope":"B","from":"2026-05-01","text":"Agendamento T-78: recebimento = 28 h."}
+  ],
+  "questions": [
+    {"id":"demo","split":"development","question":"Reserva K-25: sala pequena?","scope":"A","as_of":"2026-06-01","facet":"sala pequena","expected_value":6,"evidence":["K25-v2"]},
+    {"id":"01-historical","split":"test","question":"2026 年 3 月，P-41 夜课提前多久取消？","scope":"A","as_of":"2026-03-01","facet":"turma noite","expected_value":10,"evidence":["P41-v1"]},
+    {"id":"02-current","split":"test","question":"Prazo oficial novo cancelamento P-41 para turma noite?","scope":"A","as_of":"2026-06-01","facet":"turma noite","expected_value":30,"evidence":["P41-v2"]},
+    {"id":"03-specific-subject","split":"test","question":"K-25: 大会议室要提前多久订？","scope":"A","as_of":"2026-06-01","facet":"sala grande","expected_value":48,"evidence":["K25-v2"]},
+    {"id":"04-formal-id","split":"test","question":"V-09: balcão norte prazo?","scope":"A","as_of":"2026-06-01","facet":"balcão norte","expected_value":8,"evidence":["V09-v2"]},
+    {"id":"05-conflict","split":"test","question":"Prazo J-90 para sala pequena?","scope":"A","as_of":"2026-06-01","facet":"sala pequena","expected_value":null,"evidence":["J90-v2","J90-v2-b"]},
+    {"id":"06-no-applicable-evidence","split":"test","question":"Reembolso especial S-55 para cartão?","scope":"A","as_of":"2026-06-01","facet":"cartão","expected_value":null,"evidence":[]},
+    {"id":"07-no-id-crosslingual","split":"test","question":"加急配送要多久？","scope":"A","as_of":"2026-06-01","facet":"entrega expressa","baseline_expected_miss":true,"expected_value":11,"evidence":["A11-v2"]},
+    {"id":"08-unpermitted","split":"test","question":"T-78 的收件预约要多久？","scope":"A","as_of":"2026-06-01","facet":"recebimento","expected_value":null,"evidence":[]}
+  ]
+}

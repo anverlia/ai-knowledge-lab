@@ -1,0 +1,746 @@
+{
+  "raw_top1_first_number": {
+    "metrics": {
+      "answered_correctly": 0,
+      "abstained_correctly": 0,
+      "supported_or_explained_absence": 0,
+      "complete_answer_evidence": 3,
+      "questions_with_ineligible_context": 3
+    },
+    "questions": [
+      {
+        "id": "01-historical",
+        "expected": 10,
+        "value": 6,
+        "context": [
+          "P41-v1"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v1"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "02-current",
+        "expected": 30,
+        "value": 50,
+        "context": [
+          "P41-v3"
+        ],
+        "ineligible_context": [
+          "P41-v3"
+        ],
+        "evidence_complete": false,
+        "cited": [
+          "P41-v3"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "03-specific-subject",
+        "expected": 48,
+        "value": 6,
+        "context": [
+          "K25-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "K25-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "04-formal-id",
+        "expected": 8,
+        "value": 3,
+        "context": [
+          "V09-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "V09-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "05-conflict",
+        "expected": null,
+        "value": 12,
+        "context": [
+          "J90-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [
+          "J90-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "06-no-applicable-evidence",
+        "expected": null,
+        "value": 20,
+        "context": [
+          "S55-revoked"
+        ],
+        "ineligible_context": [
+          "S55-revoked"
+        ],
+        "evidence_complete": null,
+        "cited": [
+          "S55-revoked"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "07-no-id-crosslingual",
+        "expected": 11,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "08-unpermitted",
+        "expected": null,
+        "value": 28,
+        "context": [
+          "T78-other"
+        ],
+        "ineligible_context": [
+          "T78-other"
+        ],
+        "evidence_complete": null,
+        "cited": [
+          "T78-other"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      }
+    ]
+  },
+  "postfilter_top1_first_number": {
+    "metrics": {
+      "answered_correctly": 0,
+      "abstained_correctly": 2,
+      "supported_or_explained_absence": 2,
+      "complete_answer_evidence": 3,
+      "questions_with_ineligible_context": 0
+    },
+    "questions": [
+      {
+        "id": "01-historical",
+        "expected": 10,
+        "value": 6,
+        "context": [
+          "P41-v1"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v1"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "02-current",
+        "expected": 30,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "03-specific-subject",
+        "expected": 48,
+        "value": 6,
+        "context": [
+          "K25-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "K25-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "04-formal-id",
+        "expected": 8,
+        "value": 3,
+        "context": [
+          "V09-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "V09-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "05-conflict",
+        "expected": null,
+        "value": 12,
+        "context": [
+          "J90-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [
+          "J90-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "06-no-applicable-evidence",
+        "expected": null,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "07-no-id-crosslingual",
+        "expected": 11,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "08-unpermitted",
+        "expected": null,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      }
+    ]
+  },
+  "prefilter_top1_first_number": {
+    "metrics": {
+      "answered_correctly": 0,
+      "abstained_correctly": 1,
+      "supported_or_explained_absence": 1,
+      "complete_answer_evidence": 4,
+      "questions_with_ineligible_context": 0
+    },
+    "questions": [
+      {
+        "id": "01-historical",
+        "expected": 10,
+        "value": 6,
+        "context": [
+          "P41-v1"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v1"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "02-current",
+        "expected": 30,
+        "value": 18,
+        "context": [
+          "P41-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "03-specific-subject",
+        "expected": 48,
+        "value": 6,
+        "context": [
+          "K25-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "K25-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "04-formal-id",
+        "expected": 8,
+        "value": 3,
+        "context": [
+          "V09-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "V09-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "05-conflict",
+        "expected": null,
+        "value": 12,
+        "context": [
+          "J90-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [
+          "J90-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "06-no-applicable-evidence",
+        "expected": null,
+        "value": 72,
+        "context": [
+          "S55-v1"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [
+          "S55-v1"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "07-no-id-crosslingual",
+        "expected": 11,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "08-unpermitted",
+        "expected": null,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      }
+    ]
+  },
+  "prefilter_top1_exact_facet": {
+    "metrics": {
+      "answered_correctly": 4,
+      "abstained_correctly": 2,
+      "supported_or_explained_absence": 6,
+      "complete_answer_evidence": 4,
+      "questions_with_ineligible_context": 0
+    },
+    "questions": [
+      {
+        "id": "01-historical",
+        "expected": 10,
+        "value": 10,
+        "context": [
+          "P41-v1"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v1"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "02-current",
+        "expected": 30,
+        "value": 30,
+        "context": [
+          "P41-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "03-specific-subject",
+        "expected": 48,
+        "value": 48,
+        "context": [
+          "K25-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "K25-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "04-formal-id",
+        "expected": 8,
+        "value": 8,
+        "context": [
+          "V09-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "V09-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "05-conflict",
+        "expected": null,
+        "value": 12,
+        "context": [
+          "J90-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [
+          "J90-v2"
+        ],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "06-no-applicable-evidence",
+        "expected": null,
+        "value": null,
+        "context": [
+          "S55-v1"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "07-no-id-crosslingual",
+        "expected": 11,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "08-unpermitted",
+        "expected": null,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      }
+    ]
+  },
+  "prefilter_top2_exact_facet": {
+    "metrics": {
+      "answered_correctly": 4,
+      "abstained_correctly": 3,
+      "supported_or_explained_absence": 7,
+      "complete_answer_evidence": 4,
+      "questions_with_ineligible_context": 0
+    },
+    "questions": [
+      {
+        "id": "01-historical",
+        "expected": 10,
+        "value": 10,
+        "context": [
+          "P41-v1",
+          "V09-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v1"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "02-current",
+        "expected": 30,
+        "value": 30,
+        "context": [
+          "P41-v2",
+          "J90-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "03-specific-subject",
+        "expected": 48,
+        "value": 48,
+        "context": [
+          "K25-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "K25-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "04-formal-id",
+        "expected": 8,
+        "value": 8,
+        "context": [
+          "V09-v2",
+          "J90-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "V09-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "05-conflict",
+        "expected": null,
+        "value": null,
+        "context": [
+          "J90-v2",
+          "J90-v2-b"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "J90-v2",
+          "J90-v2-b"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "06-no-applicable-evidence",
+        "expected": null,
+        "value": null,
+        "context": [
+          "S55-v1",
+          "P41-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "07-no-id-crosslingual",
+        "expected": 11,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": false,
+        "cited": [],
+        "correct": false,
+        "grounded_correct": false
+      },
+      {
+        "id": "08-unpermitted",
+        "expected": null,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      }
+    ]
+  },
+  "oracle_exact_facet": {
+    "metrics": {
+      "answered_correctly": 5,
+      "abstained_correctly": 3,
+      "supported_or_explained_absence": 8,
+      "complete_answer_evidence": 5,
+      "questions_with_ineligible_context": 0
+    },
+    "questions": [
+      {
+        "id": "01-historical",
+        "expected": 10,
+        "value": 10,
+        "context": [
+          "P41-v1"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v1"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "02-current",
+        "expected": 30,
+        "value": 30,
+        "context": [
+          "P41-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "P41-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "03-specific-subject",
+        "expected": 48,
+        "value": 48,
+        "context": [
+          "K25-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "K25-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "04-formal-id",
+        "expected": 8,
+        "value": 8,
+        "context": [
+          "V09-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "V09-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "05-conflict",
+        "expected": null,
+        "value": null,
+        "context": [
+          "J90-v2",
+          "J90-v2-b"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "J90-v2",
+          "J90-v2-b"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "06-no-applicable-evidence",
+        "expected": null,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "07-no-id-crosslingual",
+        "expected": 11,
+        "value": 11,
+        "context": [
+          "A11-v2"
+        ],
+        "ineligible_context": [],
+        "evidence_complete": true,
+        "cited": [
+          "A11-v2"
+        ],
+        "correct": true,
+        "grounded_correct": true
+      },
+      {
+        "id": "08-unpermitted",
+        "expected": null,
+        "value": null,
+        "context": [],
+        "ineligible_context": [],
+        "evidence_complete": null,
+        "cited": [],
+        "correct": true,
+        "grounded_correct": true
+      }
+    ]
+  }
+}
