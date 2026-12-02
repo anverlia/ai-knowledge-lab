@@ -15,3 +15,6 @@
 上述实验均是本地研究记录，不是安维线上业务的效果报告。更换模型、语料或环境时，另记版本，不覆盖旧结果。
 
 [三个专题的 SOP 补测](sop-retest/README.md)：独立作答、开卷新题与跨会话复测的证据和限制。
+
+- [MCP 版本、能力与结果决策回归](mcp/README.md)
+- [Agent Skills 发现、依赖与停机沙盒](agent-skills/README.md)
