@@ -17,3 +17,4 @@
 | 向量是什么？何时用关键词、向量、混合或重排？ | [向量专题](topics/vector-search/README.md) · [向量表示](topics/vector-search/embeddings.md) · [检索选型](topics/vector-search/retrieval.md) |
 | 怎样比较精确、近似索引，做隔离、换版和撤回？ | [向量数据库与索引](topics/vector-search/storage.md) |
 | 哪里看原始数据与失败案例？ | [实验目录](lab/README.md) |
+| 哪些专题做过隔离闭卷与跨会话换题？ | [SOP 补测记录](lab/sop-retest/README.md) |
