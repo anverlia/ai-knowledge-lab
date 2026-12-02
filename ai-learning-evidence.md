@@ -62,3 +62,19 @@
 - 英文入口：ACL Anthology、ICLR／OpenReview、NeurIPS Proceedings、ACM 期刊和作者公开稿。代表查询：`agentic search external knowledge Search-o1`、`intrinsic self correction external feedback CRITIC`、`LLM agents long term memory knowledge updates LongMemEval`、`deep research benchmark citation accuracy`。
 - 中文入口：《自动化学报》《软件学报》原页、公开学术索引和作者报告。代表查询：`大语言模型 工具使用 综述`、`检索增强生成 软件学报`、`通义 深度研究 智能体 原论文`。
 - 去重优先正式出版的原文，预印本与正式版本不重复计数；不纳入转述博客、视频、产品宣传排行。未做引文数据库全量导出、正式风险偏倚评估或逐论文代码复现。中国与美国等不同团队成果按同一条件记录，不用国别推断方法优劣。
+
+## 从人的学习动作到 AI 实验
+
+| 原始来源 | 实际支持 | 不据此主张 |
+| --- | --- | --- |
+| [Chi 等 · Cognitive Science 1989](https://doi.org/10.1207/s15516709cog1302_1)；[Roediger 与 Karpicke · Psychological Science 2006](https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.2006.01693.x)；[Cepeda 等 · Psychological Bulletin 2006](https://doi.org/10.1037/0033-2909.132.3.354) | 人类自我解释研究、主动测试实验与间隔练习量化综述。设计上借鉴讲机制、先答后对、隔会话复测。 | 不证明 AI 会形成与人相同的记忆，也不证明这些时间间隔适合 AI。 |
+| [Masters · Medical Teacher 2013](https://doi.org/10.3109/0142159X.2013.800636) | 查考流传的学习金字塔归因与记忆百分比。 | 不采纳固定百分比或方式的固定记忆率；可测输出独立成立。 |
+| [Least-to-Most · ICLR 2023](https://arxiv.org/abs/2205.10625) | 特定推理任务中把复杂题拆成从易到难的子问题，并测试更难变式。 | 不证明西蒙式学习承诺，也不证明所有任务拆得越多越好。 |
+| [Snell 等 · ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b623663fd9b874366f3ce019fdfdd44-Abstract-Conference.html) | 数学推理实验证明其测试中的推理预算分配与难度有关。可借鉴“预算向难点倾斜”。 | 不是番茄法实验；不能推导研究轮次应为 25 分钟或证明本库停止规则最优。 |
+| [SkillsBench v4 · 作者版本，2026](https://arxiv.org/abs/2602.12670v4) | 87 道任务、18 组模型与运行配置中，同条件对比无技能与人工整理技能，平均通过率 33.9%→50.5%；较集中的技能表现更好。 | 不代表 Dot 或 AI 自写 SOP 能获得同样增幅。 |
+| [SkillLearnBench · 作者论文，2026](https://arxiv.org/abs/2604.20087) | 所测场景中，明确且可复用的流程更容易受益，外部反馈有助于迭代，单靠自反馈可能偏移。 | 不把开放式判断题假装成可以稳定自动打分的流程。 |
+| [SkillEvolBench · 作者预印本，2026](https://arxiv.org/abs/2605.24117) | 区分训练案例回放和冻结技能后的新任务，后者收益不稳定；原始轨迹复用经常优于提炼后的技能。 | 保留技能卡所引用的最小原始记录；不要只读摘要或把原题做对当成迁移。 |
+| [Downstream Utility · 作者预印本 v2，2026](https://arxiv.org/abs/2610.08875v2) | 在复用 SkillsBench 任务的研究中，技能收益取决于模型与运行配置。 | 同一任务集上的补充对照，不算独立新任务集复现。 |
+| [Xi 等 · Science China Information Sciences 2025](https://scis.scichina.com/en/2025/121101.pdf)；[《面向大模型时代的持续学习方法论演变》·《自动化学报》2026](https://doi.org/10.16383/j.aas.c240805) | 前者用于定位智能体的组件与研究脉络，后者梳理模型持续学习与训练范式。 | 都不是本 SOP 的干预测试；尤其不能把训练型持续学习等同于工作中的外部知识库复用。 |
+
+补查词：英文“LLM agent skills matched no skill; procedural transfer frozen deployment; self-explanation; test-time compute budgeting”，中文“大模型智能体 技能生成 跨会话记忆 学习迁移 评测；大模型 持续学习 方法论”。按“机制相关实验、相反结果、综述、设计类比”拆开看，不以来源数量定结论。实际 SOP 的增益待用新任务做同模型、同工具、同证据、同预算的配对试验。
